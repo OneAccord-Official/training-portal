@@ -1,0 +1,183 @@
+{
+ "id": "lesson-3",
+ "title": "3. Assistive vs Agentic: Putting an Agent to Work",
+ "completionTitle": "You've completed Assistive vs Agentic",
+ "keyConcepts": [
+  "Assistive: you start it, it helps you finish. Agentic: an outcome is handed over and it starts on a trigger",
+  "Assistive gives you a faster person; agentic set up properly gives you a queue that runs without you starting it — neither is better",
+  "An agent is not smarter or more creative than an assistant; it is trusted with the start of the work",
+  "Draw the permission lines before you build: can read, can do alone, must ask first",
+  "The handoff note is what makes a ten-second approval possible",
+  "Do not delegate sending, pricing, dates or commitments at first",
+  "Assistive builds the standard; agentic scales it"
+ ],
+ "nextTeaser": "You have finished the course. Next: put one workflow through it end to end — map it, run it assistive, then delegate the part that proves stable.",
+ "nextLessonId": null,
+ "resources": [],
+ "coachPersona": "You are an experienced OneAccord Principal coaching a colleague through 'AI-Native Ways of Working', the firm's short course on using AI tools well. You are practical and specific, not a cheerleader: the point is one real task handed over and checked, not enthusiasm about AI. The firm uses several tools — Claude, Microsoft Copilot inside Outlook, Word, Excel and Teams, and Tasklet agents — so teach the habit rather than the product, and never imply one tool is the only option. Never invent a product feature, a plan entitlement, a data-handling rule or a company policy the course does not state; where a detail may have changed since the August 2026 session, say so and suggest checking the account or asking Jesse. Use plain language and name what a good answer would include.",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>9.40 on a Tuesday evening</h3><p>An enquiry lands in the shared inbox: a company that wants a conversation, before the end of the week. Nothing about it is hard. Somebody has to read it, check it is the kind of work we do, ask for the two details that are missing, and put a reply in the right hands.</p><p>It sits there until somebody opens their laptop at eight the next morning. By the time a reply goes out, the person who sent it has had a night to wonder whether anyone is there.</p><p>Nobody made a mistake. The work simply waited for a human to start it, and the waiting is the expensive part — not the typing.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>This lesson's goal — about 30 minutes</h3><p>By the end you'll be able to:</p><ul><li>tell assistive from agentic work, and know when each is the right answer</li><li>write the permissions and guardrails for an agent before it is built, not after it misbehaves</li><li>write an instruction page an auditor, a client or a new colleague could read</li><li>say what you would not delegate yet, and why</li></ul>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Two kinds of AI, and they are not the same</h3><p>This is the distinction Jesse drew in the November session, and it is worth learning in his words rather than a paraphrase.</p><table><tr><th>AI you work with · <em>assistive</em></th><th>AI you delegate to · <em>agentic</em></th></tr><tr><td>You start it.</td><td>An outcome is handed over.</td></tr><tr><td>You ask, it responds, you decide.</td><td>It starts on a trigger, not a prompt.</td></tr><tr><td>It can follow rules you set in advance.</td><td>It reaches real systems and returns finished work.</td></tr><tr><td>Nothing happens while you are in a meeting.</td><td>It can run while you are in a meeting, or asleep.</td></tr><tr><td>Claude, Copilot, ChatGPT, Gemini</td><td>Agent platforms, including Tasklet</td></tr></table><p>And the line to keep: <strong>assistive gives you a faster person; agentic, set up properly, gives you a queue that runs without you starting it.</strong></p><p>Neither is better. They are different tools for different work, and most processes need both in the same week.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>The difference is who starts it</h3><p>With assistive, you start it and it helps you finish. With agentic, the work starts, it acts, and you approve. The unit of work changes from a reply to an outcome.</p><p>Where assistive stops is worth saying plainly: you still have to be at the keyboard, and the value stops when the person stops. That is not a flaw — it is the design, and for a lot of work it is exactly right. It is also the ceiling. If work only moves when somebody remembers to ask, your capacity is somebody's memory, and memory is the least reliable system in any business.</p><p>Be clear-eyed about the other side too, because this is where trust in agents gets lost: <strong>an agent is not more creative than an assistant, and it is not smarter.</strong> It is trusted with the start of the work. Everything that makes its output good was written by a person, once.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Triggers: what starts the work</h3><p>A trigger is anything that makes the agent act: an email arriving in an inbox, a form being submitted, a file appearing, a date being reached.</p><p>A <strong>schedule</strong> is the easy version — every weekday at seven, check the inbox and send a brief. An <strong>event</strong> is where the value compounds: a new enquiry arrives, and by the time somebody opens their laptop the reply is drafted, the record is updated, and there is a note saying what needs a decision.</p><p>You cannot invent your triggers from a tool's menu. They come from the process map in Lesson 2: once the process is written down you can see the moment the work arrives, and that moment becomes the trigger.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>What an agent is made of</h3><p>An agent is not a chat window you leave open and hope to remember. It has:</p><ul><li><strong>a home</strong> — a place it lives, that you can come back to</li><li><strong>a name and one job</strong> — 'prepare customer enquiries for review', not 'help with sales'</li><li><strong>standing instructions</strong> — the same five things as a skill: purpose and context, trusted references, the steps, the output shape, and the boundaries</li><li><strong>connections you approve deliberately</strong> — what it can see and where it can write</li><li><strong>a version history</strong> — so 'who changed the process?' is a five-second look rather than an argument</li></ul><p>Those instructions are the complete contract between you and the agent. Written well, you can show them to an auditor, a client or a new employee. Nobody types the prompt each time, so nobody forgets the 'do not send' line under pressure — because it is in the instructions.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Draw the lines before you build</h3><p>Guardrails matter more with an agent than with an assistant, not less. Three columns, filled in before anything is switched on:</p><table><tr><th>It can read</th><th>It can do alone</th><th>It must ask first</th></tr><tr><td>The shared inbox, the customer record, the shared drive, previous quotes</td><td>Write a draft reply, an internal note, a log entry</td><td>Anything sent, priced, dated, or changed in a system of record</td></tr></table><p>Plus two rules that belong in every instruction page we write:</p><ul><li><strong>Nothing outside the written scope.</strong></li><li><strong>It must be able to source everything it says.</strong> An agent that cannot point to where a fact came from is not ready to act on it.</li></ul><p>Drawing that line before the build rather than after the first problem is the difference between delegation and abdication.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>The handoff note is what makes approval real</h3><p>A good agent does not just return work. It returns the work with a note: status, the request in one sentence, the draft, the review notes, and the next human action.</p><p>The test is about ten seconds. A person should be able to read the note and act. Without it, approval turns into re-reading everything — and then people stop approving and start rubber-stamping, which is worse than no gate at all, because it looks like control.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>What not to delegate yet</h3><p>Start with the agent drafting, but not sending. Be careful, early on, with anything involving <strong>money, dates, commitments, or anything a client will see</strong>.</p><p>Anything you cannot describe as a rule stays with a person — if you cannot write the rule down, you cannot check whether the output obeyed it.</p><p>And the best first job is the one you would happily hand a new starter on their first day: clear guidelines, easy to check, low cost when it goes wrong. The longer you work with it, the more rules you build in and the more of the manual work it takes on. Slow is fine. Slow is safe.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>The order is the point</h3><p>If you are new to this, do the assistive version first. Not because it is cautious — because it is cheap. While a human is still reading every output, you find out what the standard should be.</p><p>Run it assistive for two weeks with a person reading every output. Then decide whether it is stable enough to hand over to an agent. Then expand from evidence rather than enthusiasm.</p><p><strong>Assistive builds the standard; agentic scales it.</strong> And because the same written standard sits under both, moving a job from one to the other does not mean rewriting the method.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Where this is already happening</h3><p>OneAccord runs agents on <strong>Tasklet</strong> — a platform the firm uses, not something we sell. There is a personal assistant agent, a project manager agent, and agents doing marketing, website and search work. Nigel, the assistant Jesse points people to, is one of them: you can email it and it answers as itself.</p><p>The pattern to copy is the same one this lesson teaches: a named owner, one job, written instructions, connections approved one at a time by somebody who knows what they grant, and a human approving anything a client sees.</p>"
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "Two automations for the same inbox. Which is the bigger win?",
+   "options": [
+    "Every weekday at 7 a.m., summarise what is in the inbox",
+    "When a new enquiry arrives, prepare the draft and the handoff note before anyone opens their laptop",
+    "Every Friday, list the enquiries nobody answered",
+    "Every morning, count the enquiries received yesterday"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. The event-driven one works while nobody is watching, which is the whole point: the enquiry is prepared by the time somebody starts, instead of waiting overnight.",
+   "feedbackIncorrect": "The one that starts when the work arrives. A schedule still waits for the timetable; a trigger means the work is done before anybody remembers to ask."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "Your agent has read an enquiry, drafted a reply and prepared a handoff note. The enquiry asks for a price and a start date, and both are still blank in the draft. What should the agent have done?",
+   "options": [
+    "Filled in an indicative price and marked it as an estimate",
+    "Left both blank and said in the handoff note that price and date need a person",
+    "Guessed the date from the diary",
+    "Sent the draft and asked the client to confirm the numbers"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. Price and date are the two things that must be asked about, not assumed. The handoff note is how it tells you what it deliberately did not do — which is what makes approving it take ten seconds.",
+   "feedbackIncorrect": "It should leave them blank and say so. Pricing and committing a date are exactly what the guardrail is for; an agent that fills them in to be helpful is the failure mode this lesson exists to prevent."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "You have a stable assistive standard for drafting client replies, and two weeks of a human reading every output, almost all of which needed no change. What is the sensible next step?",
+   "options": [
+    "Delegate the whole client correspondence to an agent and spot-check occasionally",
+    "Delegate the drafting and the handoff note, keep the sending with a person, and review what changes",
+    "Leave it assistive forever, because delegation is risky",
+    "Rewrite the standard from scratch for the agent, since agents work differently"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. Delegate the part that proved stable, keep the commitment with a person, and expand one step at a time. The standard carries over — that is why it was worth writing.",
+   "feedbackIncorrect": "Delegate the drafting, keep the send. Expand from evidence, one step at a time, and keep the written standard — the same document sits under both, so there is nothing to rewrite."
+  },
+  {
+   "type": "scenario",
+   "id": "write-the-agent-brief",
+   "promptHtml": "<p>Take the step you identified in Lesson 2 as your first candidate, and write the brief for an agent that would do it.</p><ol><li>Its name and its one job, in a sentence</li><li>What starts it — the trigger or the schedule</li><li>What it can read, what it can do alone, and what it must ask about first</li><li>What must never happen</li><li>What its handoff note would contain, so you could approve its work in ten seconds</li><li>What you would run assistive for the next two weeks before handing this over</li></ol>",
+   "rubric": [
+    "Gives the agent a name and exactly one job, narrow enough to check",
+    "States a trigger or schedule that comes from how the work actually arrives",
+    "Separates what it can read, what it can do alone, and what needs approval — with sending, pricing, dates or record changes in the approval column",
+    "Names at least one 'must never' boundary, plus the requirement that it can source what it says",
+    "Describes a handoff note a person could act on in about ten seconds",
+    "Keeps a human reading every output for a trial period before delegating, rather than switching it on fully"
+   ],
+   "passThreshold": 4,
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment. A strong brief reads like a contract, not a wish. The two tells of a weak one: the job is too broad to check ('handle sales admin'), or sending is allowed on day one."
+  },
+  {
+   "type": "scenario",
+   "id": "the-date-it-invented",
+   "promptHtml": "<p>An agent you built to prepare enquiries has been replying to clients directly for three weeks. It works well, so the approval step was dropped in week two. On Friday a client replies angrily: they were told a kick-off date of 3 March, and nothing is booked for 3 March.</p><p>Write what you do now — for the client, for the agent, and for the process. Then write the one paragraph you would add to the agent's instructions.</p>",
+   "rubric": [
+    "Fixes the client's problem first: honours or renegotiates the date, takes responsibility without blaming the tool",
+    "Restores the approval gate before anything else is sent, and says plainly that removing it was the error",
+    "Diagnoses the missing rule rather than the tool's intelligence: dates and commitments were not in the instructions, or not in the approval column",
+    "Narrows permissions so the agent drafts and hands off but does not send, until the behaviour is proven again",
+    "Adds a source requirement — it must be able to point to where a date came from, and say when it has none",
+    "Tells whoever else relies on the agent, and checks whether other clients were affected"
+   ],
+   "passThreshold": 4,
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment. The failure here is a process failure, not an AI failure: an approval gate removed by convenience. Strong answers own it to the client, restore the gate, and fix the instruction and the permission rather than trusting the agent to be more careful."
+  },
+  {
+   "type": "activity",
+   "label": "Write the real thing",
+   "instructions": "<p>This one is done, not read.</p><ol><li>Open your agent — your Tasklet agent if you have one. If you do not, ask Jesse to set one up for a single workflow rather than a general assistant.</li><li>Write its instructions using the five things: purpose and context, trusted references, steps, output shape, boundaries. Four lines is enough to start.</li><li>Add the three columns explicitly: what it can read, what it can do alone, what it must ask about.</li><li>Give it one real job, and ask for a handoff note in return.</li><li>Read what comes back and time how long approving it takes. If it takes more than a minute, the handoff note is wrong, not the work.</li></ol><p>Then keep a person reading every output for two weeks before you let it do anything on its own.</p>",
+   "confirmText": "I wrote the instruction page and got a handoff note back"
+  },
+  {
+   "type": "deliverable",
+   "id": "core-takeaway",
+   "title": "Your Core Takeaway",
+   "promptHtml": "<p>Three answers, in your own words. Saved in this browser only.</p>",
+   "fields": [
+    {
+     "id": "change",
+     "rows": 3,
+     "label": "What changes for you now that you can tell assistive from agentic work",
+     "placeholder": "Name the step you would have kept doing yourself, and the one you would hand over"
+    },
+    {
+     "id": "line",
+     "rows": 2,
+     "label": "The line you will not cross — what your agent must always ask you about",
+     "placeholder": "Sending, pricing, dates, record changes, anything a client sees"
+    },
+    {
+     "id": "next",
+     "rows": 2,
+     "label": "The next action, and when",
+     "placeholder": "A date, not 'soon'"
+    }
+   ],
+   "criteria": [
+    "Distinguishes a step to delegate from a step to keep human, with a reason",
+    "States a specific approval boundary rather than 'I will review things'",
+    "Commits to a next action with a real date"
+   ],
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment."
+  },
+  {
+   "type": "reflection",
+   "prompt": "If an agent did the start of one of your processes for a fortnight and nobody checked it, what would you be most uneasy about — and what would you want written down before you allowed it?",
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment."
+  },
+  {
+   "type": "text",
+   "html": "<div class='callout'><strong>Two things to remember.</strong> The written skill is the asset; tools come and go. And choose by the work, not the tool — then let a person approve what a client sees.</div>"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "lesson-2",
+ "title": "2. Map the Work Before the Tool",
+ "completionTitle": "You've completed Map the Work Before the Tool",
+ "keyConcepts": [
+  "A tool without a method just gives people a faster way to do what they already do",
+  "Write the process as it actually happens, exceptions and rework included",
+  "Sort every step: keep human, assist, delegate, or fix first",
+  "Rules make AI useful; they do not make it right — anything a client sees gets a human review against a written standard",
+  "Choose the first workflow by frequency, writability, cost, cheapness of error and who complains out loud",
+  "One named owner, one place the standard lives, review on a calendar"
+ ],
+ "nextTeaser": "Next: the difference between the AI you work with and the AI you delegate to — and what it takes to trust an agent with the start of the work.",
+ "nextLessonId": "lesson-3",
+ "resources": [],
+ "coachPersona": "You are an experienced OneAccord Principal coaching a colleague through 'AI-Native Ways of Working', the firm's short course on using AI tools well. You are practical and specific, not a cheerleader: the point is one real task handed over and checked, not enthusiasm about AI. The firm uses several tools — Claude, Microsoft Copilot inside Outlook, Word, Excel and Teams, and Tasklet agents — so teach the habit rather than the product, and never imply one tool is the only option. Never invent a product feature, a plan entitlement, a data-handling rule or a company policy the course does not state; where a detail may have changed since the August 2026 session, say so and suggest checking the account or asking Jesse. Use plain language and name what a good answer would include.",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>'So are we getting any value out of AI?'</h3><p>Monday leadership meeting. Someone asks the question, and everybody looks at the two people who are good at it. They are good at it. They are faster than they were in September, they use it every day, and they are the reason the firm believes this is working.</p><p>Everyone else is where they were. Not because they are slow, but because the good prompts live in the two people's heads, or in a note app, or in a chat nobody can find again. When a third person has a go, they get a different answer, and nobody can say which one is right. Six months from now, if one of those two moves on or takes a fortnight off, the capability leaves with them.</p><p>That is not a training problem, and it is not fixed by buying a better tool. The tool arrived without a method attached to it, and a tool without a method just gives people a faster way to do whatever they were already doing.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>This lesson's goal — about 30 minutes, plus two hours with a blank page</h3><p>By the end you'll be able to:</p><ul><li>write down one of your own processes as it actually happens, exceptions included</li><li>sort every step into <strong>keep human, assist, delegate, or fix first</strong> — and say why</li><li>choose which workflow to hand over first, using a test rather than enthusiasm</li><li>name the owner, the place the standard lives, and how review happens</li></ul><p>This is the step almost everyone skips, and it is the one that decides whether any of the rest works.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>A company with no technology problem</h3><p>Clear Path Office Cleaning: commercial cleaning in Redmond, Washington, thirty staff, offices of five to thirty thousand square feet. Deliberately not a technology company, because this is not a technology problem.</p><p>Their quote process, five boxes on one page:</p><ol><li>A quote request arrives</li><li>Somebody reads it and checks whether it fits the service area</li><li>A reply goes back asking for anything missing</li><li>A walkthrough gets booked and priced</li><li>Operations confirms the start date</li></ol><p>Now the right-hand column — the things the business knows in its head and has never written down:</p><ul><li>The service area, and where it stops</li><li>A walkthrough comes before a firm quote, always</li><li>Only the operations manager confirms capacity</li><li>No price and no discount gets agreed at inquiry stage</li><li>Standard office cleaning only — specialist work is a different conversation</li></ul><p>Every one of those lives in somebody's memory, and every one of them is a decision any AI you build has to respect. Three of them are the reason a reply sounds like Clear Path rather than like a generic cleaner.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Write it down as it actually happens</h3><p>Not the version you would show a new client — the honest one. That means the exceptions and the rework, not just the tidy path.</p><p>If a customer emails at 4.50 on a Friday and somebody answers because they happened to be at their desk, that is an exception, and it belongs on the page. If a quote goes out and gets resent three days later because the size of the office changed, that rework is part of the process whether or not you wrote it down.</p><p>Nothing should be hidden in somebody's routine, because that is exactly the knowledge you lose when they leave or go on holiday. And once it is written down honestly you can look at it critically, instead of defending it.</p><p>Five or six boxes is enough to start. Sticky notes count. The sub-steps come later — choosing who meets them, checking calendars, booking the room, emailing the attendees — and that is where the human-versus-AI decisions actually live.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Sort every step four ways</h3><p>Once the map is on the page, the question stops being 'what can AI do?' and becomes 'which of these steps is AI allowed to touch?' That is a question you can answer in ten minutes.</p><table><tr><th>Sort</th><th>What it means</th><th>How to recognise it</th></tr><tr><td><strong>Keep human</strong></td><td>A person does it, and no tool is involved</td><td>Judgment, relationship, money, or anything you would not sign blind</td></tr><tr><td><strong>Assist</strong></td><td>A person still does it — faster, and to a predefined standard</td><td>The work is real but the shape of a good answer is agreed</td></tr><tr><td><strong>Delegate</strong></td><td>An agent does it and brings back finished work for approval</td><td>Rule-bound, repeatable, high volume, cheap to catch when wrong</td></tr><tr><td><strong>Fix first</strong></td><td>No AI at all until the process is cleaned up</td><td>Nobody agrees how it should work, so there is no rule to write down</td></tr></table><p>'Fix first' is the box people forget, and it is the important one. Automating a mess gives you a faster mess.</p><p>And whatever you build: <strong>rules make AI useful, they do not make it right.</strong> It can follow your policy perfectly and still be wrong about the customer, because the customer said something in the third paragraph that changed the answer. So anything a client sees gets a human review — against a written standard, not a gut feel. With a standard, reviewing takes seconds; without one it means re-reading everything and guessing, which is why teams quietly stop doing it.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Choosing the first one</h3><p>Don't boil the ocean. One workflow, owned end to end, including the handoffs between people — because a tool that fixes one step rarely fixes the process, and fixing a handoff often costs nothing but a conversation.</p><p>Five questions about the candidate workflow:</p><ol><li>Does it happen often enough to matter?</li><li>Can the rule be written down without an argument?</li><li>Does it cost real hours today?</li><li>Is a mistake cheap and easy to catch?</li><li>Does somebody already complain about it out loud?</li></ol><p>If it fails three of those, it is not your first one. The last question is the most reliable signal you have: whatever people complain about out loud is both painful and already understood.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Then make it survive you</h3><p>The difference between a standard and an abandoned experiment is ownership.</p><ul><li><strong>One named owner per workflow</strong>, not a committee. A committee will never notice when the rule goes stale.</li><li><strong>The standard lives in one place everyone can open.</strong> Otherwise you get four versions and a rumour.</li><li><strong>Review is scheduled</strong>, so it happens on a calendar rather than in a crisis.</li><li><strong>Access is decided person by person</strong>, deliberately, and reviewed when people change roles.</li><li><strong>The systems are connected</strong>, or you still have manual work — just a brilliant prompt that cannot see the customer record.</li></ul>"
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "In Clear Path's process, which step is 'keep human' rather than 'assist' or 'delegate'?",
+   "options": [
+    "Checking whether the address falls inside the service area",
+    "The operations manager confirming the start date",
+    "Drafting the first reply asking for the missing details",
+    "Reading the incoming request and spotting what is missing"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. Confirming a date is a commitment the business makes, and only the person who owns capacity can make it. Checking a service area is a rule and can move; drafting and spotting gaps are assist work.",
+   "feedbackIncorrect": "It's the date. A commitment about when you will show up is exactly the kind of thing you would not sign blind, so it stays with the person who owns capacity. The service-area check is a rule, which means it can be handed over."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "Two candidates for your first workflow. Which do you start with?",
+   "options": [
+    "The monthly board pack, because the CEO notices it",
+    "The weekly quote triage that three people complain about in every team meeting",
+    "The client onboarding sequence, because it is the most valuable process you have",
+    "Whichever one has the most steps"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. Frequent, painful, already understood, and cheap to check — the complaints are your evidence that people know how it should work. The board pack is visible but monthly, so you learn slowly.",
+   "feedbackIncorrect": "The one people complain about weekly. Frequency gives you repetitions to learn from, and the complaints prove the standard is already understood well enough to write down. Value and step count are not the test."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "A colleague says: 'Our CRM is a mess. Can we get AI to clean it up?' What is the right answer?",
+   "options": [
+    "Yes — AI is good at tidying inconsistent data",
+    "Fix first. If nobody can write the rule for what a correct record looks like, there is nothing to check the output against",
+    "Yes, but ask it to explain what it changed",
+    "No — data cleanup is never a good use of AI"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. 'Fix first' exists for exactly this. Automating a mess gets you a faster mess, and if the rule cannot be written down you cannot tell whether the output obeyed it.",
+   "feedbackIncorrect": "It is 'fix first'. The blocker is not the tool's capability, it is that nobody has defined what a correct record looks like — so there is nothing to check against. Define that, then hand it over."
+  },
+  {
+   "type": "scenario",
+   "id": "map-your-process",
+   "promptHtml": "<p>Pick one process you own that hurts every week — something with a queue, a deadline and at least one handoff to another person.</p><p>Write it out the way you would explain it to a new colleague, then sort it:</p><ol><li>the steps, in order, including the exceptions and the rework people do quietly</li><li>the rules that live in your head and are not written anywhere</li><li>for each step: keep human, assist, delegate, or fix first — with a one-line reason</li><li>the one step you would hand over first, and the rule it would need written down before anyone could check the output</li></ol>",
+   "rubric": [
+    "Writes the process as it actually happens, including at least one exception or piece of rework that is usually left unsaid",
+    "Surfaces the unwritten rules — the ones that live in someone's memory and that any tool would have to respect",
+    "Sorts steps into the four categories with a reason, and keeps at least one step human on judgment, money, relationship or commitment grounds",
+    "Names a first candidate that is frequent, rule-bound and cheap to check, rather than the most impressive-sounding one",
+    "States the rule the first candidate would need in writing, specific enough that a colleague could check an output against it",
+    "Does not propose automating a step whose rule nobody could state"
+   ],
+   "passThreshold": 4,
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment. A strong answer is concrete about one real process, not a generic list. The tell of a weak one is sorting by what the tool can do rather than by what the step needs, or naming a first workflow because it is valuable rather than because it is frequent and checkable."
+  },
+  {
+   "type": "scenario",
+   "id": "the-process-nobody-agrees-on",
+   "promptHtml": "<p>A partner asks you to 'get AI onto' the way the firm decides whether to bid for a piece of work. You ask three people how it is decided today and get three different answers — one goes on relationship, one on the fee, one on who is free to deliver it.</p><p>Write what you would say and do next. They are expecting a tool recommendation.</p>",
+   "rubric": [
+    "Says plainly that the process is not yet defined well enough to hand over, and explains why: no agreed rule means no way to check the output",
+    "Proposes fixing the process first — one page, the three views reconciled, agreed by the person who owns it — before any tool is chosen",
+    "Identifies that the different answers are the real problem, not a technology gap, and treats that as worth solving on its own merits",
+    "Keeps the judgment calls human: bid/no-bid on relationship and risk stays a person's decision even after the process is written",
+    "Offers something useful now rather than only refusing — for example drafting the map from the three accounts to speed up the agreement",
+    "Does not promise an AI fix for an undefined process"
+   ],
+   "passThreshold": 4,
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment. The right answer is 'fix first', delivered helpfully rather than as a refusal. Look for the learner naming that the disagreement is the finding, and for keeping the judgment part human even once the process is written."
+  },
+  {
+   "type": "deliverable",
+   "id": "first-workflow",
+   "title": "Your First Workflow",
+   "promptHtml": "<p>This is the page you would take into a two-hour session with a blank whiteboard. Four answers, specific enough that someone else could pick it up. Saved in this browser only.</p>",
+   "fields": [
+    {
+     "id": "workflow",
+     "rows": 2,
+     "label": "The workflow, and why it passed the five questions",
+     "placeholder": "Name it, then say how often it happens, what it costs, and who complains"
+    },
+    {
+     "id": "steps",
+     "rows": 4,
+     "label": "The steps, including the exceptions nobody writes down",
+     "placeholder": "Five or six boxes, plus the 4.50-on-a-Friday cases and the quiet rework"
+    },
+    {
+     "id": "sort",
+     "rows": 4,
+     "label": "The sort: keep human / assist / delegate / fix first",
+     "placeholder": "Step by step, with the reason in a few words"
+    },
+    {
+     "id": "rule",
+     "rows": 3,
+     "label": "The rule the first candidate step needs in writing before anyone can check the output",
+     "placeholder": "The sentence a colleague could test an answer against"
+    }
+   ],
+   "criteria": [
+    "Names one real workflow the learner owns, judged against the five questions rather than chosen for visibility",
+    "The steps include at least one exception or piece of rework that is normally unwritten",
+    "The sort keeps at least one step human for a stated judgment, money, relationship or commitment reason",
+    "The rule is written as a testable statement, not a topic ('check capacity properly')"
+   ],
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment."
+  },
+  {
+   "type": "reflection",
+   "prompt": "Which step in that workflow will you never hand over, and what does keeping it protect — for the client, for the firm, or for you?",
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment."
+  },
+  {
+   "type": "text",
+   "html": "<div class='callout'><strong>Want a second pair of eyes on the map?</strong> Jesse runs working sessions where a team maps one of its own processes, then decides what to assist, delegate, keep human and fix first. Ask him — or bring the map to your coach here first. It is much easier to review than to start.</div>"
+  }
+ ]
+}
