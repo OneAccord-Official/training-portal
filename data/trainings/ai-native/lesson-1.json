@@ -1,211 +1,226 @@
 {
-  "id": "lesson-1",
-  "title": "1. Getting Started with Claude",
-  "completionTitle": "You've completed Getting Started with Claude",
-  "keyConcepts": [
-    "What AI-native means at OneAccord",
-    "Prompting fundamentals: goal, context, and letting Claude ask questions",
-    "Projects for context, skills for repeatable processes",
-    "Connectors and Claude inside Microsoft 365",
-    "Protecting client data and verifying every deliverable"
-  ],
-  "nextTeaser": "Your challenge this week: pick one task from your own work, hand the repetitive part to Claude, and check the result yourself. Bring your best skill ideas to Jesse.",
-  "resources": [
+ "id": "lesson-1",
+ "title": "1. Working with AI Assistants",
+ "completionTitle": "You've completed Working with AI Assistants",
+ "keyConcepts": [
+  "AI-native means handing over the repetitive work, not the judgment",
+  "A general request gets a general answer: goal, context, and let it ask questions",
+  "Chat assistant, assistant inside your tools, agent: the difference is how much of the work each can reach",
+  "A prompt is a message; a skill is a standard five things long, and the output shape and the boundaries are the two people leave out",
+  "Context set once: background about one thing, a process reused across many",
+  "Client work stays in company accounts, under the AI use policy",
+  "Every number, name and quotation is sourced before it reaches a client"
+ ],
+ "nextTeaser": "Next: most AI disappoints because nobody decided what to hand over. Lesson 2 maps one of your processes and sorts every step into keep human, assist, delegate, or fix first.",
+ "nextLessonId": "lesson-2",
+ "resources": [
+  {
+   "label": "Recording in SharePoint",
+   "url": "https://oneaccord.sharepoint.com/sites/OneAccordPrincipals/Shared%20Documents/%F0%9F%97%93%EF%B8%8F%20Events/Recordings/Building%20AI-Native%20Ways%20of%20Working%20Getting%20Started%20with%20Claude-20260806_155719UTC-Meeting%20Recording.mp4?web=1"
+  },
+  {
+   "label": "Claude: Skills explained",
+   "url": "https://claude.com/blog/skills-explained"
+  },
+  {
+   "label": "Claude for Microsoft 365",
+   "url": "https://support.claude.com/en/articles/13892150-work-across-microsoft-365-apps"
+  }
+ ],
+ "coachPersona": "You are an experienced OneAccord Principal coaching a colleague through 'AI-Native Ways of Working', the firm's short course on using AI tools well. You are practical and specific, not a cheerleader: the point is one real task handed over and checked, not enthusiasm about AI. The firm uses several tools — Claude, Microsoft Copilot inside Outlook, Word, Excel and Teams, and Tasklet agents — so teach the habit rather than the product, and never imply one tool is the only option. Never invent a product feature, a plan entitlement, a data-handling rule or a company policy the course does not state; where a detail may have changed since the August 2026 session, say so and suggest checking the account or asking Jesse. Use plain language and name what a good answer would include.",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<h3>Three tabs, none of them open</h3><p>Thursday afternoon. A proposal letter to draft, an hour of client call to turn into notes, and a deck to restructure before Monday.</p><p>You have three tools that could help. A Claude account, opened after the August session, used twice. Copilot, sitting in Outlook above every email you have never pressed it on. And a Tasklet agent a colleague set up for your team in September, which you have never messaged.</p><p>All three times the pattern was the same. You typed something, waited, and got back writing that read like a consulting blog: fluent, general, and useless for the client in front of you. You rewrote it yourself, which took longer than writing it from scratch. So the tabs stay shut.</p><p>Almost everyone who says they 'didn't get on with AI' stopped at exactly that point. The reason is rarely the tool. A general request gets a general answer, and none of those three were told what you actually wanted.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>This lesson's goal — about 25 minutes, plus one real task of your own</h3><p>By the end you'll be able to:</p><ul><li>brief any of the firm's AI tools so what comes back is something you would send</li><li>pick the right kind of tool for the job, instead of defaulting to whichever tab is open</li><li>put the standard behind the answer in one place, so two people get the same answer</li><li>say what client information may go in, and what never does</li><li>name the check you run every time, before anything reaches a client</li></ul><p>Lesson 2 is about deciding what to hand over in the first place. Lesson 3 is about handing an outcome, not a question, to an agent. This one is about getting a good answer out of any of them.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Where this lesson comes from</h3><p>It is built from the live OneAccord session <em>Building AI-Native Ways of Working</em>, recorded in August 2026 and taught entirely on Claude. Watch it — it is still the clearest walkthrough of the habits.</p><p>Two things to hold in mind while you do. First, it names Claude throughout because that was the tool on screen; the habits are not Claude's, and this lesson marks where Copilot and Tasklet differ. Second, product details move fast. Where the recording is now out of date, the text below says so rather than repeating it.</p><p><strong>Before you start:</strong> do anything to do with client work in a company account, in whichever tool you are using. The recording sits on the OneAccord Principals SharePoint site — if it won't open for you, ask Jesse for access.</p>"
+  },
+  {
+   "type": "video",
+   "src": "https://oneaccord.sharepoint.com/sites/OneAccordPrincipals/_layouts/15/embed.aspx?UniqueId=b3c50e5a-e822-4f4b-95ff-5514cb356a7e&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
+   "title": "Building AI-Native Ways of Working: Getting Started with Claude",
+   "links": [
     {
-      "label": "Recording in SharePoint",
-      "url": "https://oneaccord.sharepoint.com/sites/OneAccordPrincipals/Shared%20Documents/%F0%9F%97%93%EF%B8%8F%20Events/Recordings/Building%20AI-Native%20Ways%20of%20Working%20Getting%20Started%20with%20Claude-20260806_155719UTC-Meeting%20Recording.mp4?web=1"
-    },
-    {
-      "label": "Claude: Skills explained",
-      "url": "https://claude.com/blog/skills-explained"
-    },
-    {
-      "label": "Claude for Microsoft 365",
-      "url": "https://support.claude.com/en/articles/13892150-work-across-microsoft-365-apps"
+     "label": "Video won't play? Open it in SharePoint",
+     "url": "https://oneaccord.sharepoint.com/sites/OneAccordPrincipals/Shared%20Documents/%F0%9F%97%93%EF%B8%8F%20Events/Recordings/Building%20AI-Native%20Ways%20of%20Working%20Getting%20Started%20with%20Claude-20260806_155719UTC-Meeting%20Recording.mp4?web=1"
     }
-  ],
-  "blocks": [
+   ],
+   "confirmText": "I've watched the video — continue",
+   "note": "<strong>Recorded August 2026, and taught entirely on Claude.</strong> The habits it shows are not Claude's — they work the same in Copilot, ChatGPT or your Tasklet agent. Where this lesson generalises the advice, or corrects something said on the call, the text says so."
+  },
+  {
+   "type": "text",
+   "html": "<h3>Same request, twice</h3><p>Two Principals, the same Thursday, the same letter to write. One typed a line and hoped. The other used the framework in section 2. Here is what each got back.</p><table><tr><th>The one-line ask</th><th>The ask that works</th></tr><tr><td><em>\"Write a proposal letter for a manufacturing client.\"</em></td><td><em>\"Who we are: I'm a Principal at OneAccord; you're a proposal editor who writes plainly and hates consulting jargon. How do we get what we want: a one-page letter to the owner and his daughter, 300 words maximum, asking for a 45-minute meeting. Context: family-owned manufacturer, 40 years old, second generation coming in, two conversations so far, and the owner's real worry is what happens when he stops — not growth. Ask me questions first; don't write until you have what you need.\"</em></td></tr><tr><td>Back came a letter about 'leveraging synergies across the value chain'. True of no client, usable for none.</td><td>Back came four questions, then a letter that named the succession worry in the opening line. Two edits and it was sent.</td></tr></table><p>The difference was not the tool, the model or the day. It was how much the person told it before asking.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>1. Two shapes of assistant</h3><p>Everything in this lesson is <strong>assistive AI</strong>: the AI you work with. You start it, you ask, it responds, you decide. (Lesson 3 covers the other kind, where you hand over an outcome and an agent does the work.)</p><p>Assistive AI comes in two shapes, and choosing between them is most of the time you will save or waste.</p><table><tr><th></th><th>In a chat window</th><th>Inside the tool you are already in</th></tr><tr><td><strong>Examples</strong></td><td>Claude, ChatGPT, Gemini</td><td>Microsoft Copilot in Outlook, Word, Excel and Teams; Claude add-ins for Microsoft 365</td></tr><tr><td><strong>What it can see</strong></td><td>Only what you paste, upload or connect</td><td>The email, document or meeting in front of you</td></tr><tr><td><strong>Reach for it when</strong></td><td>You have the material and want a better version of it, or the job is thinking rather than editing</td><td>The work is already in a Microsoft app and copying it out would be the slow part</td></tr></table><p>Which model you prefer matters far less than whether you gave it your standard and your context. Most of them do very similar things. Spend your time on the procedure, not on choosing the brand.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>2. How to brief any of them</h3><p>Every one of them answers three questions badly if you leave them out.</p><p><strong>Goal.</strong> Say exactly what you want and in what form: 'give me ten LinkedIn post ideas', '300 words, one page, ends with a request for a meeting'.</p><p><strong>Context.</strong> Give everything you know: the client, the history, what has been tried, your hunch, what went wrong last time. Speak it into the microphone — you get your full train of thought out in two minutes, and these tools work out mis-transcribed words from context far better than they work out what you left out.</p><p><strong>Let it ask.</strong> A good assistant often asks three to five clarifying questions before it starts. If one jumps straight to an answer, tell it: 'ask me questions first.'</p><p>The shorthand we use is the <strong>WE framework</strong>: <em>Who are we?</em> — who you are and the role the AI should play — and <em>How do we get what we want?</em> — the specific task plus what a win looks like. When the first answer misses, correct it and add what it was missing rather than starting over; that second message is where most of the quality comes from. And while you are still thinking out loud, say 'don't build anything yet', so effort doesn't go into a deliverable that changes in the next sentence.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>3. A prompt is a message. A skill is a standard.</h3><p>This is the part most teams skip, and it is why one person gets good results and nobody else does. Their prompts live in their head, in a note app, or in a chat they cannot find again. Three people ask the same question and get three different answers, and nobody can say which one was right.</p><p>A <strong>skill</strong> is your procedure written down once, where everyone uses it: the policy, the steps, the shape of the output, and the boundaries. Claude calls these skills, Tasklet calls them skills too, and other tools use other names. The name does not matter. The point is that the rules sit in one place instead of in a prompt somebody types.</p><p>Five things go into one, and the last two are the ones people leave out:</p><ol><li><strong>Purpose and context</strong> — what it is for, and who it serves.</li><li><strong>Trusted references</strong> — the facts, the policy, the definitions, the approved wording. The things that normally live in somebody's head.</li><li><strong>The steps</strong>, in the order you want them, and what to do when something is missing.</li><li><strong>The output shape</strong> — what done looks like, every time, so the result can be judged against it rather than re-read from scratch.</li><li><strong>The boundaries</strong> — what must never happen, and what a person has to decide.</li></ol><p>Without an output shape you get a different answer every time, and every answer needs a fresh review, so the time you saved evaporates. Without boundaries you get confident nonsense delivered neatly — which is worse than an obvious error, because it survives a quick read.</p><p>Writing one takes a few minutes per paragraph, and the person who owns the process should write it, because they are the only one who knows the exceptions.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>4. Context you set once</h3><p>Two different things get confused, and they are worth separating.</p><table><tr><th></th><th>Background about one thing</th><th>A process reused across many</th></tr><tr><td><strong>What it holds</strong></td><td>Everything about one client, one offering or one recurring job: the files, the history, the notes</td><td>How a job is done: the steps, the shape, the boundaries</td></tr><tr><td><strong>When it applies</strong></td><td>Every time you work on that client or offering</td><td>Whenever that job comes up, for anyone</td></tr><tr><td><strong>Examples</strong></td><td>One per client engagement; one for the OASYS (OneAccord's strategic planning and execution practice) offering; one for your own practice</td><td>The OneAccord (OA) brand kit, OA documents, the CSP (Client Success Plan) process, an SOP (standard operating procedure) builder, a RACI (responsible, accountable, consulted, informed) framework</td></tr><tr><td><strong>What each tool calls it</strong></td><td>Claude: a project. Tasklet: a thread with its own files. Microsoft: an agent or a notebook, depending on your licence</td><td>Claude: a skill. Tasklet: a skill. Others: saved prompts or templates</td></tr></table><p>Rule of thumb: <strong>one thing for background, many things for a process</strong>. And check what your own account actually has before you plan around it — these features differ by licence and change faster than any course can track.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>5. Work where the work already is</h3><p>Copying things between systems is where both the time and the errors come from: somebody copies the wrong paragraph, half the thread, or misses the attachment.</p><p>Copilot is already inside Outlook, Word, Excel and Teams, so the email or document in front of you is in reach without any setup. Claude reaches the same places through <strong>connectors</strong>, or as an add-in inside the Microsoft apps. A Tasklet agent reaches them through <strong>connections</strong> somebody has approved on the firm's account.</p><p>Approve those connections deliberately, one at a time, knowing what each one gives the tool access to — and then do use them. A model that cannot see your system is a very expensive way to retype.</p><p>One correction to the recording, because the details have moved: it describes Claude's Microsoft 365 add-ins as available on a paid plan with cross-app use switched on by an organisation owner. Whether you have that on your account today is worth checking rather than assuming.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>6. Client data, and the check you always run</h3><p>The recording says 'the paid account is the secure account'. Good instinct, too simple. The accurate version:</p><ul><li><strong>Do client work in a company account</strong>, in whichever tool, and follow the OneAccord AI use policy. If you have not seen that policy, ask before you share client material.</li><li><strong>A paid personal plan is not automatically safe.</strong> Consumer plans — Free, Pro, Max — carry a setting that lets your chats be used to improve the model, and it is up to each user. Business plans are governed by commercial terms and handled separately.</li><li><strong>On any other tool, especially a free one</strong>, do not paste client information until you know its data-training settings. If in doubt, ask before you share.</li><li><strong>Recording client and sales calls is the OneAccord standard</strong>, and Teams shows a recording notice. Summaries are one of the best uses of these tools.</li></ul><p>Then the check, which never changes: <strong>every number, name, quotation and citation is traced to a real source before it leaves.</strong> An unsourced claim gets cut or labelled as your judgment. Rules make these tools useful; they do not make them right — a model can follow your policy perfectly and still be wrong about the client, because the client said something in the third paragraph that changed the answer.</p>"
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "A client emails you a spreadsheet of employee salaries and asks for a market comparison. Where does that work happen?",
+   "options": [
+    "In whichever AI tool is fastest — the question is the same either way",
+    "In a company account, in a tool whose data handling has been confirmed — or not in an AI tool at all until it has",
+    "In a free tool, as long as you delete the chat afterwards",
+    "In your personal paid account, because paying means the data is protected"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. Paying for a consumer plan does not make it safe for client data: consumer settings vary per user and can allow chats to train the model. Company account, confirmed settings, and the policy.",
+   "feedbackIncorrect": "Not quite. 'Fastest' and 'paid' are not safety tests, and deleting a chat does not undo what was already sent. Use a company account in a tool whose data handling has been confirmed — and if you cannot confirm it, keep the data out until you can."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "You want OneAccord's brand kit — colours, fonts, logo rules — applied the same way in every piece of work, whoever is doing it. Where does it belong?",
+   "options": [
+    "Background for one client, because it is about OneAccord",
+    "A reusable process the tool follows on demand — a skill",
+    "A SharePoint folder nobody opens",
+    "Nowhere: paste it into each chat"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. Reused across many things means a skill: written once, used by everyone, and every output comes out on brand without anybody remembering the hex codes.",
+   "feedbackIncorrect": "It's a skill. The brand kit is not background about one engagement — it is a standard applied to everything, so it should be callable from any chat and shared with the team."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "The email you need summarised is sitting in Outlook, and the AI assistant you have open is in a browser tab. What is the better move?",
+   "options": [
+    "Paste the whole thread in and hope you copied the right part",
+    "Use the assistant that can already see the message — Copilot in Outlook, or a tool with an approved connection to your mail — and only paste when neither exists",
+    "Forward the email to your personal account so you can paste it there",
+    "Summarise it from memory and ask the AI to tidy the wording"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. Copy-and-paste is where the missing attachment and the half-thread come from. Reach for the tool that can already see the source, and approve its connections deliberately.",
+   "feedbackIncorrect": "The better move is the tool that can see the source. Pasting invites the wrong paragraph and the missing attachment, and forwarding client mail to a personal account is exactly the data path we avoid."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "An AI tool produces a slide saying 'companies like yours typically lose 23% of value to owner dependency'. You cannot find where the number came from, and the deck goes to the client tomorrow. What happens to the number?",
+   "options": [
+    "Leave it in: the model is trained on a lot of business writing",
+    "Leave it in but soften it with 'up to'",
+    "Cut it or replace it with a figure you can source, before the deck leaves",
+    "Leave it in and mention it is AI-generated"
+   ],
+   "correctIndex": 2,
+   "feedbackCorrect": "Right. Unsourced numbers get cut or replaced. 'The AI said it' is not a source, and 'up to' makes an invented figure harder to defend, not easier.",
+   "feedbackIncorrect": "It gets cut or replaced with something you can source. Attributing it to the AI does not make it defensible, and 'up to' does not fix an invented figure."
+  },
+  {
+   "type": "scenario",
+   "id": "scenario",
+   "promptHtml": "<p>A client tells you: <em>\"I tried AI and I don't like it. It never gives me good answers.\"</em> They also mention, in passing, that they paste a few client spreadsheets into a free AI tool on their phone.</p><p>Write how you'd respond. Explain what you'd suggest they change, and how you'd handle the data concern without lecturing them.</p>",
+   "rubric": [
+    "Suggests briefing better: a clear goal and real context, ideally spoken, with the AI invited to ask clarifying questions first",
+    "Says to correct or refine a weak answer by adding information instead of giving up, or mentions giving the tool an example of work they liked",
+    "Raises the data concern concretely: free tools may train on what you paste, so client data belongs in a business account with known settings — and says it without moralising",
+    "Reinforces that a person still reviews and verifies the output before relying on it or sending it"
+   ],
+   "passThreshold": 3,
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment. The learner is coaching a client, not selling. Good answers name the mechanism (a general request gets a general answer), give one thing to try this week, and treat the data point as practical rather than as a scolding."
+  },
+  {
+   "type": "scenario",
+   "id": "the-number-that-wasnt-ours",
+   "promptHtml": "<p>Three weeks after a strategy session, a client's CFO replies to your deck: <em>\"Slide 14 says companies like ours typically lose 23% of value to owner dependency. Our board wants the source for that. Where did it come from?\"</em></p><p>The number came from the AI tool you were using. It read well, it supported the point you were making, and nobody checked it before the deck went out. You have looked and you cannot find a study that says 23%.</p><p>Write your reply to the CFO, and then what you would change in how you work so this does not happen again.</p>",
+   "rubric": [
+    "Owns the error plainly to the client — no blaming the tool, no hiding behind 'AI-generated'",
+    "Corrects the record in writing: the slide is withdrawn or reissued with whatever figure can be sourced, and everyone who received the deck is told",
+    "States the rule going forward: every number, name, quotation and citation is traced to a real source before it leaves; unsourced claims are cut or labelled as judgment",
+    "Changes the process, not just the slide — a checking step for statistics and citations, sources kept alongside the claim, or the firm's own data used instead",
+    "Introduces no new unverified claim while fixing the old one"
+   ],
+   "passThreshold": 4,
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment. This is the failure this course exists to prevent. The strongest answers are unflinching about the error, fix the record in writing, and put the check into the process rather than into good intentions."
+  },
+  {
+   "type": "activity",
+   "label": "Do it once, for real",
+   "instructions": "<p>Pick one task you did this week that took over 30 minutes and was mostly assembly: a summary, a restructure, a first draft, a set of options. Do it again with an AI tool, using what this lesson taught.</p><ol><li>Choose the tool that can already see the material — Copilot if it lives in Outlook or Word, your agent if it lives in the firm's systems, a chat window if you have to bring it.</li><li>Write the ask with the WE framework: who you are and the role the AI should play, then the task and what counts as a win. Speak the context rather than typing it.</li><li>Tell it to ask you questions first, and answer them properly. That is where your advantage lives.</li><li>When the first result misses, correct it once instead of starting over. Note what you had to add.</li><li>Check every number, name and quotation before you would send it anywhere. Compare the clock with what the task took you on Monday.</li></ol><p>If it goes badly, that is data — bring it to the coach with what you typed.</p>",
+   "confirmText": "I ran it on my own work and corrected the first result"
+  },
+  {
+   "type": "deliverable",
+   "id": "core-takeaway",
+   "title": "Your Core Takeaway",
+   "promptHtml": "<p>Three answers, in your own words. Your coach reads these, so make them true rather than tidy. They are saved in this browser only.</p>",
+   "fields": [
     {
-      "type": "text",
-      "html": "<p><strong>Getting Started with Claude.</strong> This is Claude 101, built from a live OneAccord session, <em>Building AI-Native Ways of Working</em>. Watch the recording, read the short teaching sections (they confirm the key ideas and correct or update a few things said on the call), answer a knowledge check, then respond to a scenario. Your coach grades it, and 3 of 4 points passes.</p>"
+     "id": "task",
+     "rows": 3,
+     "label": "The task you handed over, and what came back",
+     "placeholder": "Name the real task and whether the output was usable"
     },
     {
-      "type": "video",
-      "src": "https://oneaccord.sharepoint.com/sites/OneAccordPrincipals/_layouts/15/embed.aspx?UniqueId=b3c50e5a-e822-4f4b-95ff-5514cb356a7e&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
-      "title": "Building AI-Native Ways of Working: Getting Started with Claude",
-      "links": [
-        {
-          "label": "Video won't play? Open it in SharePoint",
-          "url": "https://oneaccord.sharepoint.com/sites/OneAccordPrincipals/Shared%20Documents/%F0%9F%97%93%EF%B8%8F%20Events/Recordings/Building%20AI-Native%20Ways%20of%20Working%20Getting%20Started%20with%20Claude-20260806_155719UTC-Meeting%20Recording.mp4?web=1"
-        }
-      ],
-      "confirmText": "I've watched the video — continue",
-      "note": "<strong>Heads up:</strong> the recording was made in August 2026 and the automatic transcript garbles some words. Where you see or hear \"Clark\" or \"cloud\", it means <strong>Claude</strong>, and \"Oasis\" means <strong>OASYS</strong>. A few points on the call are also refined in the sections below, so treat this text as the current version."
+     "id": "caught",
+     "rows": 2,
+     "label": "What it got wrong that you caught",
+     "placeholder": "A fact, a number, a tone, something invented"
     },
     {
-      "type": "text",
-      "html": "<h3>1. What \"AI-native\" means</h3><p>An AI-native organization hands the mundane, repetitive work to AI so people can do what only people can do: <strong>judgment, creativity, expertise and client relationships</strong>. The payoff is more time, more energy and better <strong>margin</strong>, for OneAccord and for your own consulting practice.</p><p>AI-native does <em>not</em> mean replacing people. You stay accountable for everything that goes to a client.</p><p>Three quick wins most people start with: <strong>drafting emails</strong>, <strong>meeting summaries</strong> (record your Teams calls and let AI capture the notes so you can focus on the client), and <strong>restructuring docs and decks</strong>.</p>"
-    },
-    {
-      "type": "text",
-      "html": "<h3>2. Prompting fundamentals</h3><ul><li><strong>Goal:</strong> say exactly what you want from Claude and in what form (\"give me 10 LinkedIn post ideas\", \"help me think this through\").</li><li><strong>Context:</strong> give everything you know: the client, the tool, what's been tried, your hunch. <em>Speak it</em> with the microphone; you'll get your full train of thought in quickly, and Claude works out mis-transcribed words from context.</li><li><strong>Let Claude ask questions:</strong> Claude often asks 3 to 5 clarifying questions on its own. If a tool jumps straight to answers, tell it: \"Ask me questions first.\"</li></ul><p>A useful shortcut is the <strong>WE framework</strong>: <em>Who are we?</em> (who you are and the role Claude should play, such as a seasoned editor) and <em>How do we get what we want?</em> (the specific task plus the victory outcome, so the work aims at a bullseye and not just an activity).</p><p>If an answer misses, don't give up on AI. Correct it: \"that's not what I asked for\", \"that's wrong because…\", or add more information. Sharing an example of a past workflow also cuts the number of rounds a lot.</p><p><strong>Tip:</strong> when you're still working out requirements, say <em>\"Don't build anything yet\"</em>. Otherwise Claude may start producing a deliverable you'll change in the next message, which wastes credits.</p>"
-    },
-    {
-      "type": "text",
-      "html": "<h3>3. Projects vs. skills</h3><p>This was the most-asked question on the call, so here is the clean version.</p><table><tr><th></th><th>Project</th><th>Skill</th></tr><tr><td>What it is</td><td>A workspace for <em>one</em> client, offering or initiative</td><td>A repeatable process or framework Claude follows the same way every time</td></tr><tr><td>Holds</td><td>Knowledge files, instructions, chat history, memory</td><td>Step-by-step instructions, templates and reference files</td></tr><tr><td>When Claude uses it</td><td>Always, for every chat in that project</td><td>On demand, in any chat or project, when it's relevant or you call it</td></tr><tr><td>Examples</td><td>A client engagement; building the OASYS offering</td><td>OA brand kit, OA documents, CSP process, SOP builder, a RACI framework, the sales coach</td></tr></table><p><strong>Rule of thumb:</strong> if it's <em>context about one thing</em>, use a project. If it's <em>a process you'll reuse on many things</em>, make it a skill. They work best together: a client project supplies the context, and skills supply the how (\"use the CSP skill on this client\", \"brand this with the OA brand kit\").</p><p>Practical notes:</p><ul><li>Start a new project by asking Claude to help you write the project instructions.</li><li>A document created inside a project is <strong>not</strong> saved to its knowledge base automatically. Add final versions deliberately, and leave drafts out.</li><li>Skills are editable. After using one, ask Claude to review how the work went and suggest updates. To build one, just say \"I need to create a Claude skill for…\" and the built-in skill creator takes over.</li><li>Skills shared across the company keep everyone on one version. Sending copies around creates version-control problems, so ask before circulating files.</li></ul>"
-    },
-    {
-      "type": "text",
-      "html": "<h3>4. Connectors and Claude inside Microsoft 365</h3><p>A <strong>connector</strong> gives Claude permission to read, and sometimes update, the tools you already use: Outlook email, SharePoint, Notion, Slack, Granola call transcripts and hundreds more. Instead of copying and pasting between tools, you say \"pull the transcript from my call with…and add the to-dos to Notion.\"</p><p>Two clarifications on what was said in the session:</p><ul><li>Claude is also available <strong>inside Excel, Word, PowerPoint and Outlook</strong> as add-ins (installed from the Microsoft Marketplace) on a paid Claude plan. On Team and Enterprise plans an organization owner must switch on cross-app use first.</li><li><strong>Claude in Chrome</strong> is a browser extension, not a connector in the strict sense. It can research a site and fill in forms for you while you watch. It will pause when you need to step in, for example to pay.</li></ul><p>Not sure whether something connects? <strong>Ask Claude.</strong> \"Do you have a connector for this tool?\" is a perfectly good question.</p>"
-    },
-    {
-      "type": "text",
-      "html": "<h3>5. Protect client data and verify everything</h3><p>The call said \"the paid account is the secure account.\" That's a good instinct but too simple. The accurate version:</p><ul><li>Use OneAccord's <strong>company Claude account</strong> for client work and follow the <strong>OneAccord AI use policy</strong>.</li><li>Personal Free, Pro and Max accounts have a setting that lets your chats be used to improve the model, and it's up to each user. So a paid personal plan is <em>not</em> automatically safe for client data. Business plans (Team and Enterprise) are governed by commercial terms and are handled separately.</li><li>On any other AI tool, especially a free one, don't paste client information until you've confirmed its data-training settings. If in doubt, ask before you share.</li><li>Keep work and personal chats separate. Claude builds memory from your conversations, so keeping the work account for work keeps its context clean and relevant.</li></ul><p><strong>Recording calls:</strong> recording every client and sales call is the OneAccord standard, and Teams shows a recording notice to participants. Make sure clients know they're being recorded, and check the AI use policy if you're unsure.</p><p><strong>Never send anything you haven't read.</strong> You still verify accuracy before it goes to a client. The goal is for the human to do only what a human should do, not to skip the human.</p>"
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "In your own words, which best describes an AI-native organization?",
-      "options": [
-        "One that replaces consultants with AI agents wherever possible",
-        "One that hands repetitive, mundane work to AI so people focus on judgment, creativity, expertise and client relationships",
-        "One that uses AI only for drafting emails",
-        "One that lets each person use any AI tool with any client data"
-      ],
-      "correctIndex": 1,
-      "feedbackCorrect": "Right. AI takes the mundane work; people bring judgment and expertise, and that builds margin.",
-      "feedbackIncorrect": "Not quite. AI-native means AI handles the mundane work so people can focus on what only humans can do."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "You're about to ask Claude for help with a tricky client problem. Which prompt approach works best?",
-      "options": [
-        "A one-line question, then judge the answer",
-        "State the goal, then give full context by speaking it, and let Claude ask clarifying questions",
-        "Ask for the final deliverable right away and edit it afterward",
-        "Copy your last prompt from a different task"
-      ],
-      "correctIndex": 1,
-      "feedbackCorrect": "Exactly. Goal plus rich context plus letting Claude ask questions gets much better results.",
-      "feedbackIncorrect": "Better: state the goal, give full context (speaking it is fastest), and let Claude ask clarifying questions."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "You're gathering requirements for a new deliverable and Claude keeps starting to build it. What should you say?",
-      "options": [
-        "Nothing, just let it finish and redo it later",
-        "\"Don't build anything yet. Ask me questions first until we have the full picture.\"",
-        "Start a brand-new account",
-        "Switch to a shorter prompt"
-      ],
-      "correctIndex": 1,
-      "feedbackCorrect": "Right. Holding off the build until requirements are clear saves time and credits.",
-      "feedbackIncorrect": "Tell Claude not to build yet and to ask questions first. Otherwise it rebuilds every time you add instructions."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "You have a OneAccord brand kit you want to use on every client deliverable, in any project. Where should it live?",
-      "options": [
-        "A project, because it's about OneAccord",
-        "A skill, because it's a reusable process Claude can use anywhere",
-        "A SharePoint template library nobody opens",
-        "It doesn't need to be saved"
-      ],
-      "correctIndex": 1,
-      "feedbackCorrect": "Correct. Reusable across many things means a skill.",
-      "feedbackIncorrect": "It should be a skill. Skills are reusable across projects and chats; projects hold context about one thing."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "You're working with one specific client and want Claude to remember their documents, history and instructions for every chat about them. What fits best?",
-      "options": [
-        "A project for that client",
-        "A skill for that client",
-        "Only a saved email",
-        "A free personal account"
-      ],
-      "correctIndex": 0,
-      "feedbackCorrect": "Right. A project keeps one client's context together and always available.",
-      "feedbackIncorrect": "That's a project: a workspace of context for one client, always loaded for chats inside it."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "You created a final proposal inside a client project. What's true about the project's knowledge base?",
-      "options": [
-        "It's saved there automatically",
-        "It's saved only if you deliberately add it",
-        "Claude deletes it after a week",
-        "Only drafts are saved"
-      ],
-      "correctIndex": 1,
-      "feedbackCorrect": "Correct. Add finished documents to the knowledge base on purpose, and leave drafts out.",
-      "feedbackIncorrect": "Documents created in a project aren't added to the knowledge base automatically. Add final versions deliberately."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "Which statement about protecting client data is the most accurate?",
-      "options": [
-        "Any paid AI account is safe for client data",
-        "Use the OneAccord company account, follow the AI use policy, and check data-training settings before putting client information into any other tool",
-        "Free accounts are fine if you delete the chat afterward",
-        "Client data is safe in any tool as long as it's for work"
-      ],
-      "correctIndex": 1,
-      "feedbackCorrect": "Right. The company account and the AI use policy come first, and other tools need a check.",
-      "feedbackIncorrect": "Paid doesn't automatically mean safe. Use the company account, follow the AI use policy, and check settings before sharing client data elsewhere."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "Claude drafted a client-ready deck for you and it looks great. What now?",
-      "options": [
-        "Send it: Claude is accurate",
-        "Read it through and verify it before it goes to the client",
-        "Ask a colleague to send it",
-        "Ask Claude to send it without review"
-      ],
-      "correctIndex": 1,
-      "feedbackCorrect": "Exactly. You stay accountable, so read it and verify it first.",
-      "feedbackIncorrect": "Always review and verify. AI does the busy work; you are still responsible for the result."
-    },
-    {
-      "type": "scenario",
-      "id": "scenario",
-      "promptHtml": "<p>A client tells you: <em>\"I tried AI and I don't like it. It never gives me good answers.\"</em> They also mention they paste a few client spreadsheets into a free AI tool on their phone.</p><p>Write how you'd respond. Explain what you'd suggest they change and how you'd handle the data concern.</p>",
-      "rubric": [
-        "Suggests better prompting: a clear goal and lots of context (ideally spoken), and inviting the AI to ask clarifying questions",
-        "Says to correct or refine weak answers by adding information instead of giving up, or mentions giving examples",
-        "Raises the data concern: don't put client data in a free or unvetted tool; use a business account and check data-training settings and policy",
-        "Reinforces that a person still reviews and verifies AI output before relying on it or sending it"
-      ],
-      "passThreshold": 3,
-      "coachContext": "OneAccord is becoming an AI-native organization: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring docs and decks, building branded deliverables) so consultants spend time on judgment, creativity, expertise and client relationships, which builds margin. Prompting fundamentals: state the goal (what you want from Claude and the format), give rich context (speak into the mic for a few minutes; Claude can infer mis-transcribed words), and let Claude ask 3-5 clarifying questions (if it doesn't, tell it to). J.R. Covey's WE framework: 'Who are we?' (define who you are and the role Claude plays) and 'How do we get what we want?' (specific task plus the victory outcome). If output is poor, correct it, re-explain or add information; keep practicing. Tell Claude 'do not build yet' while still gathering requirements, to avoid wasting credits. Giving Claude an example of a past workflow cuts iterations. Projects = a dedicated workspace for ONE client, offering or initiative, with knowledge files, instructions and chat history that are always loaded for chats in that project. Project memory builds from chats. Documents made in a project are not automatically saved to its knowledge base; ask to save final versions only. Ask Claude to help write the project instructions first. Skills = repeatable, reusable procedures or frameworks (OA brand kit, OA documents, CSP process, SOP creator, process mapping, a RACI framework, sales coach) that Claude can use from any chat or project and loads only when needed. Rule of thumb: project for context about one thing, skill for a process reused across many things. Skills are editable and can be improved after use by asking Claude to review how it went. Org-wide skills can be shared with everyone. Use the built-in skill creator. Connectors give Claude permission to read and act in tools you already use (Microsoft 365 email, SharePoint, Excel, PowerPoint; Notion; Slack; Granola for call transcripts). Claude also works inside Excel, Word, PowerPoint and Outlook via add-ins on a paid plan (on Team/Enterprise an admin must enable cross-app use). Claude in Chrome is a browser extension that can navigate sites and fill forms. If unsure whether a connector exists, ask Claude. Safety: never present anything to a client you haven't read and verified; human stays accountable. Use the OneAccord company Claude account and follow the OneAccord AI use policy; do not put client data into free or personal AI accounts, and check the tool's data-training settings. Consumer plans (Free, Pro, Max) can be used for model improvement if the user opts in, so a paid personal plan is not automatically 'secure'. Keep work and personal chats separate."
-    },
-    {
-      "type": "reflection",
-      "id": "reflection",
-      "prompt": "This week's challenge: pick one task from your own work that AI could take over or speed up. Which task is it, and what will you hand to Claude versus keep for yourself?",
-      "coachContext": "OneAccord is becoming an AI-native organization: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring docs and decks, building branded deliverables) so consultants spend time on judgment, creativity, expertise and client relationships, which builds margin. Prompting fundamentals: state the goal (what you want from Claude and the format), give rich context (speak into the mic for a few minutes; Claude can infer mis-transcribed words), and let Claude ask 3-5 clarifying questions (if it doesn't, tell it to). J.R. Covey's WE framework: 'Who are we?' (define who you are and the role Claude plays) and 'How do we get what we want?' (specific task plus the victory outcome). If output is poor, correct it, re-explain or add information; keep practicing. Tell Claude 'do not build yet' while still gathering requirements, to avoid wasting credits. Giving Claude an example of a past workflow cuts iterations. Projects = a dedicated workspace for ONE client, offering or initiative, with knowledge files, instructions and chat history that are always loaded for chats in that project. Project memory builds from chats. Documents made in a project are not automatically saved to its knowledge base; ask to save final versions only. Ask Claude to help write the project instructions first. Skills = repeatable, reusable procedures or frameworks (OA brand kit, OA documents, CSP process, SOP creator, process mapping, a RACI framework, sales coach) that Claude can use from any chat or project and loads only when needed. Rule of thumb: project for context about one thing, skill for a process reused across many things. Skills are editable and can be improved after use by asking Claude to review how it went. Org-wide skills can be shared with everyone. Use the built-in skill creator. Connectors give Claude permission to read and act in tools you already use (Microsoft 365 email, SharePoint, Excel, PowerPoint; Notion; Slack; Granola for call transcripts). Claude also works inside Excel, Word, PowerPoint and Outlook via add-ins on a paid plan (on Team/Enterprise an admin must enable cross-app use). Claude in Chrome is a browser extension that can navigate sites and fill forms. If unsure whether a connector exists, ask Claude. Safety: never present anything to a client you haven't read and verified; human stays accountable. Use the OneAccord company Claude account and follow the OneAccord AI use policy; do not put client data into free or personal AI accounts, and check the tool's data-training settings. Consumer plans (Free, Pro, Max) can be used for model improvement if the user opts in, so a paid personal plan is not automatically 'secure'. Keep work and personal chats separate."
-    },
-    {
-      "type": "links",
-      "html": "<div class='callout'><strong>Have a skill idea?</strong> If a skill would help the whole company, build a draft or bring the idea to Jesse and we'll roll it out.</div>",
-      "links": [
-        {
-          "label": "Claude: Skills explained",
-          "url": "https://claude.com/blog/skills-explained"
-        },
-        {
-          "label": "Claude for Microsoft 365",
-          "url": "https://support.claude.com/en/articles/13892150-work-across-microsoft-365-apps"
-        }
-      ]
+     "id": "check",
+     "rows": 2,
+     "label": "The check you will run every time, before anything reaches a client",
+     "placeholder": "One sentence a colleague could apply to their own work"
     }
-  ]
+   ],
+   "criteria": [
+    "Names a real task the learner actually handed over, not a hypothetical one",
+    "Identifies a specific error or weakness that was caught, rather than 'it was fine'",
+    "States a check specific enough for a colleague to apply, not 'review it carefully'"
+   ],
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment."
+  },
+  {
+   "type": "reflection",
+   "prompt": "The boundary: which part of your work will you not hand to AI, and why not? Name one thing you will keep doing yourself even when a tool could produce a version of it — and what that protects.",
+   "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment."
+  },
+  {
+   "type": "links",
+   "html": "<div class='callout'><strong>Have a skill idea?</strong> If a skill would help the whole company, bring it to Jesse and we'll write it once for everyone. Same for anything in this lesson that no longer matches what you see on screen — product details move faster than this page.</div>",
+   "links": [
+    {
+     "label": "Claude: Skills explained",
+     "url": "https://claude.com/blog/skills-explained"
+    },
+    {
+     "label": "Claude for Microsoft 365",
+     "url": "https://support.claude.com/en/articles/13892150-work-across-microsoft-365-apps"
+    }
+   ]
+  }
+ ]
 }
