@@ -1,137 +1,210 @@
 {
-  "id": "lesson-1",
-  "title": "Lesson 1: Foundations of OASYS",
-  "completionTitle": "You've completed Lesson 1: Foundations of OASYS",
-  "keyConcepts": [
-    "Your role: a BOS coach who guides clients from setup to self-management",
-    "The BOS upgrade market: owner-led businesses from $10M+ in revenue, no upper cap (sweet spot $25M to $100M)",
-    "All operating systems share the same roots; OASYS uses Ninety's vocabulary under the OneAccord brand",
-    "Every session ties back to the owner's three objectives"
-  ],
-  "nextTeaser": "Next, Lesson 2 walks the full client engagement: roadmap, kickoff, success indicators, and how graduation fits an engagement with no planned end.",
-  "nextLessonId": "lesson-2",
-  "resources": [
+ "id": "lesson-1",
+ "title": "Lesson 1: Foundations of OASYS",
+ "completionTitle": "You've completed Lesson 1: Foundations of OASYS",
+ "keyConcepts": [
+  "Your role: a BOS coach who guides the leadership team from setup to self-management",
+  "Fit: owner-led, $10M+ revenue with no upper cap (sweet spot $25M-$100M), and a leadership team to do the work with",
+  "OASYS runs at the leadership level, above any one function",
+  "All operating systems share the same roots; OASYS uses Ninety's vocabulary under the OneAccord brand",
+  "Every session ties back to one of the owner's three objectives"
+ ],
+ "nextTeaser": "Next, Lesson 2 walks the full client engagement: the roadmap, the kickoff, how success is measured, and how graduation fits an engagement with no planned end.",
+ "nextLessonId": "lesson-2",
+ "resources": [
+  {
+   "label": "Ninety: 9 Core Competencies brief",
+   "url": "https://www.ninety.io/library/9-core-competencies-brief"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p><strong>Two enquiries land the same morning.</strong></p><p><strong>One</strong> is from the owner of a $42M manufacturer. He has five people who run functions, a leadership team that already meets every week, and a plan nobody has executed. <strong>The other</strong> is from the owner of a $6M design-build firm who read <em>Traction</em>, wants “that” for his company, and has fourteen people — all of whom report to him.</p><p>One of these is an OASYS client. The other needs a different conversation first, and saying yes to it would cost you both a year. By the end of this lesson you’ll know which is which, and why — and revenue alone won’t be the reason.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>By the end of this lesson you’ll be able to:</strong></p><ol><li><strong>Judge</strong> whether an owner is an OASYS client, using the two tests that actually decide it.</li><li><strong>Explain</strong> where OASYS operates in a company, and why that rules some businesses out for now.</li><li><strong>Tie</strong> every exercise you run back to one of the owner’s three objectives, so the team never has to ask “why are we doing this?”</li></ol><p>Lesson 1 of 6. This course prepares you to lead clients through an OASYS engagement as their <strong>BOS coach</strong>. Complete <em>OASYS Strategic Planning: Overview</em> first — this course builds on it.</p>"
+  },
+  {
+   "type": "video",
+   "src": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/_layouts/15/embed.aspx?UniqueId=ad4be2b9-8b82-4b6c-98f1-98e32edc3ce5&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
+   "title": "The OASYS Offering",
+   "links": [
     {
-      "label": "Ninety: 9 Core Competencies brief",
-      "url": "https://www.ninety.io/library/9-core-competencies-brief"
+     "label": "Video won't play? Open it in SharePoint",
+     "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Client%20Operations/Training%20Videos/OASYS-MI%2001%20-%20The%20OASYS%20Offering%20%28BOS%20Upgrade%20Market%29.mp4?web=1"
     }
-  ],
-  "blocks": [
+   ],
+   "confirmText": "I've watched the video - continue",
+   "note": "<strong>Listen for:</strong> who OASYS clients are, where OASYS operates in a company, and why Doug says all operating systems share the same roots."
+  },
+  {
+   "type": "text",
+   "html": "<div class='callout'><strong>What changed since these videos were recorded (2026)</strong><br>Practice lead is Jesse Kreun (acting Managing Principal). OASYS fits owner-led businesses from $10M+ in revenue, with no upper cap (the firm's sweet spot is $25M to $100M) &mdash; not a 20-to-500-employee band.</div>"
+  },
+  {
+   "type": "text",
+   "html": "<div class='callout'><strong>Words you’ll hear.</strong><br><strong>OASYS</strong> — OneAccord’s business operating system offering.<br><strong>BOS (Business Operating System)</strong> — the way a company leads and manages: how decisions get made, how goals are set, how people are held accountable. Every company has one; most have never designed it.<br><strong>EOS (Entrepreneurial Operating System)</strong> — the best-known rival, from <em>Traction</em>.<br><strong>4DX (The 4 Disciplines of Execution)</strong> — another body of the same underlying ideas.<br><strong>SPE (Strategic Planning and Execution)</strong> — what older OneAccord material calls this work. Same thing.<br><strong>ninety.io</strong> — the software platform the system runs on.<br><strong>KPI</strong> — key performance indicator: one number, one owner, one target, reviewed on a rhythm.</div>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>The same two enquiries, sorted</h3><p>Here is how those two mornings actually resolve. Nothing in this table is about how much you like the owner or how big the fee could be.</p><table><thead><tr><th></th><th>The $42M manufacturer</th><th>The $6M design-build firm</th></tr></thead><tbody><tr><td><strong>Is there a leadership team?</strong></td><td>Yes — five people who manage functions, already meeting weekly.</td><td>No — fourteen people report to the owner.</td></tr><tr><td><strong>Where do decisions sit?</strong></td><td>With a team that is learning to decide together.</td><td>With one person, who is the constraint.</td></tr><tr><td><strong>What would they actually buy?</strong></td><td>An upgrade to a system that already half works.</td><td>Their first management layer — which is what they need, and it isn’t our product.</td></tr><tr><td><strong>What happens if you sell it now?</strong></td><td>A leadership team learns to run the business without the owner in every call.</td><td>Two days of workshops with one participant, then weekly meetings he attends alone. Nobody’s fault but yours for taking it.</td></tr></tbody></table><p>This is why the qualifier is <strong>$10M+ in revenue</strong>: not because a smaller company can’t benefit, but because revenue is the plainest sign that a leadership team exists to do the work with. Our work happens with that team.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>The BOS upgrade market</h3><ul><li><strong>Who:</strong> owner-led businesses from <strong>$10M+ in revenue</strong>, with no upper cap — the firm’s sweet spot is <strong>$25M to $100M</strong>. They already run on <em>some</em> operating system; the job is to upgrade it so they can reach bigger goals.</li><li><strong>Where:</strong> the leadership level, above any one function like sales, operations or finance. As a company grows, the owner delegates and builds a real leadership team; that team is who we coach. About five people is ideal — enough to be a team, few enough to decide in a day.</li><li><strong>Same roots, different brands:</strong> EOS, Scaling Up, 4DX and the rest all draw on the same ideas from authors like Gerber, Harnish, Lencioni and Collins. OASYS adopts Ninety’s vocabulary and puts the OneAccord brand on it.</li></ul><p>Useful consequence: because the roots are shared, you are never selling something a prospect has never heard of. You are selling the version that fits their business, delivered by someone who will adapt it.</p>"
+  },
+  {
+   "type": "video",
+   "src": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/_layouts/15/embed.aspx?UniqueId=cf120367-bbe0-4804-a705-7efcc5292ef2&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
+   "title": "The Owner's Journey with OASYS",
+   "links": [
     {
-      "type": "text",
-      "html": "<p><strong>Lesson 1 of 6.</strong> Welcome to <strong>Mastering OASYS</strong>. This course prepares you to lead clients through an OASYS engagement as their <strong>BOS coach</strong>: from kickoff, through the implementation workshops and the quarterly rhythm, to the day they run their operating system on their own.</p><p>Before you start, complete <em>OASYS Strategic Planning: Overview</em>. This course builds on it.</p><p>Each lesson mixes short videos, key points, a knowledge check, and a realistic coaching scenario your AI coach grades. The last lesson ends with your own implementation plan.</p><div class='callout'>These videos were recorded with the first OASYS implementer cohort in 2025. Doug Hall presents them and helped launch the practice. Jesse Kreun is acting Managing Principal and leads the OASYS practice; questions go to him.</div>"
-    },
-    {
-      "type": "text",
-      "html": "<h3>Quick refresher</h3><ul><li><strong>Strategic planning</strong> answers three questions: <em>Where are we now? Where do we want to go? How will we get there?</em></li><li><strong>A Business Operating System</strong> is the set of repeatable processes, tools and disciplines a company uses to lead and manage. It brings clarity on roles, a rhythm for communication and accountability, and a structured way to solve problems. Without a strong one, even a great plan falters in execution.</li></ul>"
-    },
-    {
-      "type": "text",
-      "html": "<div class='callout'><strong>What changed since these videos were recorded (2026)</strong><br>Practice lead is Jesse Kreun (acting Managing Principal). OASYS fits owner-led businesses from $10M+ in revenue, with no upper cap (the firm's sweet spot is $25M to $100M) &mdash; not a 20-to-500-employee band.</div>"
-    },
-    {
-      "type": "video",
-      "src": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/_layouts/15/embed.aspx?UniqueId=ad4be2b9-8b82-4b6c-98f1-98e32edc3ce5&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
-      "title": "The OASYS Offering",
-      "links": [
-        {
-          "label": "Video won't play? Open it in SharePoint",
-          "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Client%20Operations/Training%20Videos/OASYS-MI%2001%20-%20The%20OASYS%20Offering%20%28BOS%20Upgrade%20Market%29.mp4?web=1"
-        }
-      ],
-      "confirmText": "I've watched the video - continue",
-      "note": "<strong>Listen for:</strong> who OASYS clients are, where OASYS operates in a company, and why Doug says all operating systems share the same roots."
-    },
-    {
-      "type": "text",
-      "html": "<h3>The BOS upgrade market</h3><ul><li><strong>Who:</strong> owner-led businesses from <strong>$10M+ in revenue</strong>, no upper cap (the firm's sweet spot is $25M to $100M). They already run on <em>some</em> operating system; our job is to upgrade it so they can reach bigger goals.</li><li><strong>Where:</strong> the leadership level, above any one function like sales, operations or finance. As a company grows, the owner delegates and builds a real leadership team; that team is who we coach.</li><li><strong>Same roots, different brands:</strong> EOS, Scaling Up, 4DX and the rest all draw on the same ideas from authors like Gerber, Harnish, Lencioni and Collins. OASYS adopts Ninety's vocabulary and puts the OneAccord brand on it.</li></ul>"
-    },
-    {
-      "type": "video",
-      "src": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/_layouts/15/embed.aspx?UniqueId=cf120367-bbe0-4804-a705-7efcc5292ef2&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
-      "title": "The Owner's Journey with OASYS",
-      "links": [
-        {
-          "label": "Video won't play? Open it in SharePoint",
-          "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Client%20Operations/Training%20Videos/OASYS-MI%2002%20-%20The%20Owner%27s%20Journey%20with%20OASYS.mp4?web=1"
-        }
-      ],
-      "confirmText": "I've watched the video - continue",
-      "note": "<strong>You've seen this one.</strong> It's the same clip as Lesson 2 of the Overview. Watch it now as an implementer: every workshop you run should connect back to these three objectives."
-    },
-    {
-      "type": "text",
-      "html": "<h3>Connecting the work to what owners want</h3><p>Owners buy OASYS because of pain in one of three areas: achieving the business's <strong>purpose and goals</strong>, gaining <strong>time freedom</strong> through a self-managing company, and building <strong>enterprise value</strong>. As a coach, keep those visible. When a team asks \"why are we doing this?\", the answer should trace back to one of the three.</p>"
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "Which company is the best fit for OASYS?",
-      "options": [
-        "A solo owner with two employees and no leadership team.",
-        "An owner-led business with $10M+ in revenue and no upper cap.",
-        "Only companies above 1,000 employees.",
-        "Any company, as long as it uses ninety.io."
-      ],
-      "correctIndex": 1,
-      "feedbackCorrect": "Right. The qualifier is $10M+ in revenue, with no upper cap. The firm's sweet spot is $25M to $100M, but a $10M business is in scope because our offerings fit it. Big enough to have a leadership team, and still a business where the owner's habits shape how it runs.",
-      "feedbackIncorrect": "OASYS targets owner-led businesses from $10M+ in revenue with no upper cap; the sweet spot is $25M to $100M. Headcount follows from revenue, but revenue is the qualifier — and a business under $25M is in scope, not an exception."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "At what level of the company does OASYS operate?",
-      "options": [
-        "Inside a single department, like sales",
-        "The front line",
-        "The leadership level, above the individual functions",
-        "Only the board of directors"
-      ],
-      "correctIndex": 2,
-      "feedbackCorrect": "Exactly. It's how the company leads and manages, not any one function.",
-      "feedbackIncorrect": "OASYS works at the leadership level, above functions like sales, operations and finance."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "How does OASYS relate to other operating systems like EOS and Scaling Up?",
-      "options": [
-        "It was invented from scratch and shares nothing with them",
-        "It's a licensed EOS franchise",
-        "They share the same underlying ideas; OASYS uses Ninety's vocabulary under the OneAccord brand",
-        "It replaces the leadership team with software"
-      ],
-      "correctIndex": 2,
-      "feedbackCorrect": "Right. Same roots, different branding and approach.",
-      "feedbackIncorrect": "All these systems share the same roots. OASYS adopts Ninety's vocabulary, co-branded as OneAccord OASYS."
-    },
-    {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "A leadership team asks why they need to spend a full day on their org chart. What should your answer connect to?",
-      "options": [
-        "The software's requirements",
-        "The coach's preferred method",
-        "One of the owner's objectives, such as building a self-managing company",
-        "Industry best practice in their vertical"
-      ],
-      "correctIndex": 2,
-      "feedbackCorrect": "Exactly. Tie every exercise back to what the owner actually wants.",
-      "feedbackIncorrect": "Tie it to the owner's objectives. A clear org chart is how you build a self-managing company and reduce owner dependence."
-    },
-    {
-      "type": "scenario",
-      "id": "scenario",
-      "promptHtml": "<p>A fellow principal introduces you to the owner of a 14-person landscaping design firm. Everyone reports directly to the owner, there's no management layer, and he says: <em>\"I read <strong>Traction</strong> and I want that for my company. Can you implement OASYS for us?\"</em></p><p>How do you respond? Write what you'd say to him.</p>",
-      "rubric": [
-        "Recognizes the fit concern: OASYS is built around a leadership team (the owner plus the people who manage functions), and this firm has no management layer yet",
-        "Explores his pain and goals (purpose, time freedom, enterprise value) before deciding, rather than saying yes or no immediately",
-        "Offers an honest path that fits his stage, such as starting lighter, self-implementing on ninety.io with OneAccord support, or revisiting OASYS as he builds a leadership team",
-        "Stays positive about his interest in an operating system and keeps the relationship open with a clear next step"
-      ],
-      "passThreshold": 3,
-      "coachContext": "This is OneAccord's 'Mastering OASYS: Becoming a Certified Implementer' course for principals who will coach clients through OASYS. OASYS is OneAccord's Business Operating System (BOS), built on the Ninety OS model and run on ninety.io; older materials say 'SPE' (Strategic Planning and Execution) and Doug says 'Oasis'. Doug Hall presents the videos and helped launch the practice. Jesse Kreun is acting Managing Principal and leads the OASYS practice; questions about the practice go to Jesse. The implementer is a BOS COACH: teaches the system and ninety.io, models and facilitates meetings, monitors ninety.io usage, holds the leadership team accountable, sets quarterly planning dates on a rolling 12-month basis and the next annual retreat date, builds trust, helps the team discover its own answers (Raise, Discuss, Resolve), and does NOT run day-to-day operations. Market: the 'BOS upgrade market' - owner-led businesses from $10M+ revenue, no upper cap (firm sweet spot $25M-$100M) that already have a BOS (their current way of leading and managing, a level above functions like sales, ops, finance); the work is with the leadership team (owner/CEO plus the 3-7 direct reports who manage functions; about 5 is ideal). All BOS frameworks (EOS, Scaling Up, 4DX, OKRs, Great Game of Business) share the same underlying ideas from Gerber, Harnish, Lencioni, Collins and others; OASYS adopts Ninety's vocabulary co-branded as OneAccord OASYS. Owner objectives: achieve purpose and goals; increase time freedom via a self-managing company; optimize enterprise value (reduce owner dependence, improve financial performance). Six upgrade strategies: equip the leadership team with tools and methods; right people and culture; alignment on a vision; right goals and objectives; right KPIs; execution accountability. The 'secret sauce' is connecting strategy to execution. Ten success indicators (reviewed with clients quarterly): solid strategy, shared vision, right people in right seats, great teamwork, right numbers, consistent execution, solving issues, getting the right stuff done (90-day cadence), financial performance, enterprise value. Ninety's 9 core competencies: vision, customer, goals, people, structure (some versions say culture), data, meetings, process, enterprise value. Roadmap: assessments/conversations -> situation analysis and proposal -> owner/CEO agreement -> baseline (the client's own ninety.io account, opened under OneAccord's Ninety agency account, lightweight CSP/business assessment, enterprise value appraisal, behavioral assessments such as DISC/Predictive Index/Culture Index, work-style tools such as Working Genius or Kolbe) -> three implementation workshops (Foundation, Vision, Goal Setting) -> coach weekly meetings ('teach one, coach one'; doing more than two makes the client dependent) -> set quarterly planning dates for a rolling 12 months -> the first two-day session IS year one's annual session and carries the Foundation work -> three one-day quarterlies a year plus one two-day annual session a year, ongoing with no planned end (graduation allowed, not the goal). Kickoff: the Managing Principal owns the SOW and its pricing; the client signs in Zoho Sign and OneAccord's CEO signs for OneAccord (currently Nick Anderson); Alex Evenson (Controller) sends the first invoice; there is no CSM on an OASYS-only engagement; coach schedules a 60-90 minute kickoff with key leaders; sets up the client's ninety.io account with Abby following the 'Onboarding a Client to Ninety.io' SOP; sends a welcome packet (OASYS overview, ninety.io intro, roles and expectations, pre-work); kickoff agenda: review BOS-upgrade goals, timeline and milestones, orient to ninety.io, assign a client BOS Champion; lock in all implementation meeting dates and send invites before the call ends. Workshop logistics: senior leaders only; a no-interruption venue, off-site if the office will distract; about 7 hours (+/- 1), oriented to objectives not filling time; in person is best, virtual works with breaks about every hour; ideally 2-4 weeks apart so behaviors sink in, so the three workshops form the client's first quarter. The coach chooses methods; outcomes matter. The order of foundational meetings can flex to client needs (e.g. urgent people issues, existing clear vision), but all elements eventually get covered. Facilitation: published agenda, timekeeping, active listening, respectful dialogue, guide don't dominate, open-ended questions, draw out quiet voices, summarize, drive to decisions, assign who/what/when in ninety.io, confirm next steps. Foundation Setting: objectives and ground rules (finish time, breaks together, no devices, kind but honest, advance the conversation, confidentiality); check-in and shift to working ON the business; set expectations for an ongoing annual engagement with no planned end; Org Fitness baseline; 5 Stages of Development / 'hitting the ceiling'; org chart (structure first, people second; look 6-12 months out; one accountable person per core function; seats with Roles/Accountabilities/Responsibilities; Visionary and 2iC; fill seats using CCC: Competency, Commitment, Capacity; aim for 80% right); Rocks (3-7 SMART company 90-day priorities, long-term issues prioritized 5 to 1); Scorecard (about 15 KPIs, ~3 per core function, each with an owner and target, reviewed weekly, missed targets go to Issues, 13 weeks at a glance); Meetings discipline (same day, time, agenda, start and end on time; Raise, Discuss, Resolve; decide who runs meetings and who updates ninety.io); homework; conclude with feedback and a 1-10 rating. Vision Setting: turn expectations into agreements; Focus Filters: core values (3-7, discovered not created, used to hire/fire/review/reward/recognize, fit check), industry and niche, compelling why (not about money, bigger than a goal), ideal customer (geographics, demographics, psychographics), compelling value proposition (innovation, cost, service, status); Compelling and Audacious Goal (at least 5 years out, bold, SMART, consistent with focus filters); homework: finalize values, core values speech at an all-hands, enter focus filters in ninety.io Vision. Goal Setting: 3-year goals (date, 1-3 financial goals, 1-3 KPIs, envision, agree transparency level); 1-year goals (3-7 goals or no more than the number of senior leaders, numerical and operational); set Rocks; tackle issues with RDR. OneAccord's own decks combine Vision and Goal Setting into one workshop, and there is an optional Sales Engine workshop. Weekly Team Meeting (run in ninety.io): Segue (personal and professional good news), Data/Scorecard (identify off-track numbers, add to Issues, no deep analysis), Rocks fly-by (on/off track; off-track to Issues), Headlines (cascading messages for other teams), To-Dos (5-minute check; off-track to Issues), Issues (cull, prioritize 5-1, resolve by To-Do, move to long-term, or solve), Conclude (recap and rate 1-10; anyone rating under 9 explains why). A scribe captures To-Dos and decisions. Quarterly planning: objectives and ground rules, check-in and expectations, quarter review (rocks, measurables, One-Thing promises, team health using Lencioni's five dysfunctions: trust, conflict, commitment, accountability, results, each rated 1-10; about 90% hit rate counts as a 10), 9 core competencies and org fitness review, focus filters check, operating system upgrades, key topics, set 3-7 SMART rocks, long-term issues via RDR, next steps (confirm next QPM/APM), conclude and rate. Ideally in person, every 90 days. Annual planning retreat: two days off-site. Day 1: progress reviews, team health, 9 core competencies, SWOT, vision and focus filters, 3-year goals. Day 2: 3-year recap, key topics, 1-year goals, rocks, long-term issues, next steps. Graduation = client moves into self-management of its BOS. It can be the coach's or the client's decision, timely or premature. Premature graduation is when the client is not about 80% strong across the 9 core competencies; common causes: budget crunch, chemistry mismatch with the coach, unresolved leadership-team dysfunction (e.g. a COO wanting to prove they can run it). Risks of self-management: quarterly rigor backslides, schedules stretch, self-facilitated sessions go poorly (you can't read the label from inside the jar), the CEO loses an advisor and the leadership team loses a coach. Respond by protecting a third-party facilitator for quarterlies/annuals, offering a lighter or lower-cost option, or helping them find another facilitator or peer group. Competitors: EOS/Traction sets the mark; Doug calls EOS the 'Toyota Camry' of operating systems, a reliable 80% solution, but rigid ('EOS pure', like a franchise that can't change the menu). OASYS is equally granular, built on Ninety's 9 core competencies versus EOS's 6 components, adds depth in strategy, financial literacy and culture, and is flexible (can change the order of sessions and add best-in-class tools) while still structured. Don't trash competitors. ninety.io: get access via Abby; learn through Knowledge > 'The 90 Way' and ninety.io resources; practice in a free trial company, not in OneAccord's real account. Ninety.io templates must be rebranded to OneAccord standards before client use."
+     "label": "Video won't play? Open it in SharePoint",
+     "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Client%20Operations/Training%20Videos/OASYS-MI%2002%20-%20The%20Owner%27s%20Journey%20with%20OASYS.mp4?web=1"
     }
-  ],
-  "coachPersona": "You are an experienced OneAccord OASYS implementer coaching a principal through 'Mastering OASYS: Certified Implementer', which prepares principals to coach client leadership teams through OASYS on ninety.io. OneAccord's values are Service, Compassion and Truth. Use plain, warm, specific language."
+   ],
+   "confirmText": "I've watched the video - continue",
+   "note": "<strong>You've seen this one.</strong> It's the same clip as Lesson 2 of the Overview. Watch it now as an implementer: every workshop you run should connect back to these three objectives."
+  },
+  {
+   "type": "text",
+   "html": "<h3>Connecting the work to what owners want</h3><p>Owners buy OASYS because of pain in one of three areas: achieving the business’s <strong>purpose and goals</strong>, gaining <strong>time freedom</strong> through a self-managing company, and building <strong>enterprise value</strong>. Keep those visible. When a team asks “why are we doing this?”, the answer should trace back to one of the three — every time, in one sentence.</p><table><thead><tr><th>The owner says</th><th>The objective underneath</th><th>What you’ll actually build</th></tr></thead><tbody><tr><td>“I want the company to run without me in every decision.”</td><td>Time freedom</td><td>An org chart with real seats, and a weekly meeting the team runs.</td></tr><tr><td>“We keep making plans and never finishing them.”</td><td>Purpose and goals</td><td>Three to seven SMART Rocks a quarter, each with one owner.</td></tr><tr><td>“If I got hit by a bus tomorrow…”</td><td>Enterprise value</td><td>A documented system, numbers anyone can read, and a 2iC.</td></tr></tbody></table><p><strong>2iC</strong> means second in command: the person who can run the business if the owner is unavailable.</p>"
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "An owner-led business with $6M in revenue and no management layer asks you to run OASYS for them. What’s the honest answer?",
+   "options": [
+    "Yes — revenue is only a guideline, so take it and adapt",
+    "No, and never speak to them again",
+    "Not yet: OASYS is built around a leadership team, so name what has to exist first and keep the relationship open",
+    "Yes, but run it with the owner alone until he hires managers"
+   ],
+   "correctIndex": 2,
+   "feedbackCorrect": "Right. The qualifier is $10M+ with no upper cap, and the work happens with a leadership team. Saying “not yet” with a reason and a path keeps the relationship; saying yes would sell them something they can’t use.",
+   "feedbackIncorrect": "OASYS is a leadership-level upgrade, and this owner has no leadership team to upgrade. The honest answer is “not yet”, with what has to change and an open door — not a sale, and not a brush-off."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "At what level of the company does OASYS operate?",
+   "options": [
+    "Inside a single department, like sales",
+    "The front line",
+    "The leadership level, above the individual functions",
+    "Only the board of directors"
+   ],
+   "correctIndex": 2,
+   "feedbackCorrect": "Exactly. It’s how the company leads and manages, not any one function.",
+   "feedbackIncorrect": "OASYS works at the leadership level, above functions like sales, operations and finance."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "A prospect says: “Isn’t this just EOS with a different logo?” What’s the best answer?",
+   "options": [
+    "“EOS is outdated; nobody serious uses it now.”",
+    "“They share the same roots. OASYS is as thorough, built on nine core competencies rather than six, and flexible enough to fit your business.”",
+    "“It’s a licensed EOS franchise.”",
+    "“It’s software — the system is automatic once you log in.”"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. Same roots, real differences, and no trashing of a system his peer group probably respects.",
+   "feedbackIncorrect": "All these systems share the same roots. OASYS adopts Ninety’s vocabulary under the OneAccord brand, covers nine core competencies rather than six, and adapts to the client. Never knock the competitor."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "A leadership team asks why they need to spend a full day on their org chart. What should your answer connect to?",
+   "options": [
+    "The software’s requirements",
+    "The coach’s preferred method",
+    "One of the owner’s objectives, such as building a self-managing company",
+    "Industry best practice in their vertical"
+   ],
+   "correctIndex": 2,
+   "feedbackCorrect": "Exactly. Tie every exercise back to what the owner actually wants.",
+   "feedbackIncorrect": "Tie it to the owner’s objectives. A clear org chart is how you build a self-managing company and reduce owner dependence."
+  },
+  {
+   "type": "scenario",
+   "id": "scenario",
+   "promptHtml": "<p>A fellow principal introduces you to the owner of a 14-person landscaping design firm. Everyone reports directly to the owner, there's no management layer, and he says: <em>\"I read <strong>Traction</strong> and I want that for my company. Can you implement OASYS for us?\"</em></p><p>How do you respond? Write what you'd say to him.</p>",
+   "rubric": [
+    "Recognizes the fit concern: OASYS is built around a leadership team (the owner plus the people who manage functions), and this firm has no management layer yet",
+    "Explores his pain and goals (purpose, time freedom, enterprise value) before deciding, rather than saying yes or no immediately",
+    "Offers an honest path that fits his stage, such as starting lighter, self-implementing on ninety.io with OneAccord support, or revisiting OASYS as he builds a leadership team",
+    "Stays positive about his interest in an operating system and keeps the relationship open with a clear next step"
+   ],
+   "passThreshold": 3,
+   "coachContext": "This is OneAccord's 'Mastering OASYS: Certified Implementer' course for principals who will coach client leadership teams through OASYS. OASYS is OneAccord's business operating system offering, built on the Ninety OS model and run on the ninety.io software platform. A BOS (Business Operating System) is the way a company leads and manages: how decisions get made, how information flows, how goals are set, how people are held accountable. Every company already has one, usually informal. Older OneAccord material calls this work 'SPE' (Strategic Planning and Execution); Doug Hall, who presents the videos, says 'Oasis'. The implementer is a BOS COACH: teaches the system and ninety.io, models and then hands over the meetings, monitors ninety.io usage, holds the leadership team accountable, sets quarterly planning dates on a rolling 12-month basis and the next annual date, builds trust, helps the team find its own answers (Raise, Discuss, Resolve), and does NOT run day-to-day operations. Market: the 'BOS upgrade market' - owner-led businesses from $10M+ in revenue, no upper cap (firm sweet spot $25M-$100M) that already run some operating system; the work is with the leadership team (the owner/CEO plus the people who manage functions, about five is ideal). Owner objectives: achieve purpose and goals; gain time freedom through a self-managing company; build enterprise value. Jesse Kreun is acting Managing Principal and leads the OASYS practice; questions about the practice, access, or a client's Ninety account go to Jesse. OneAccord pays for the Ninety licence while we are the client's active coach, so there is nothing for a coach to arrange, invoice or bill. Never quote prices; price and scope questions go to the Managing Principal. Coach in plain, warm, specific language and never invent a rule the standard doesn't state. OneAccord's values are truth, compassion and service. In this lesson the principal must judge fit: an owner-led business from $10M+ in revenue with a leadership team is the OASYS client, and the work is at the leadership level, above any one function. A firm with no management layer can still become a client later; saying yes now would hurt both sides. Never quote a price or a scope."
+  },
+  {
+   "type": "scenario",
+   "id": "just-the-sales-team",
+   "promptHtml": "<p>The owner of a $30M distributor — real leadership team, six direct reports — says on your second call: <em>“I don’t need all that leadership stuff. I want OASYS for my sales team. Can you run it just for them?”</em></p><p>Write what you’d say.</p>",
+   "rubric": [
+    "Recognises that OASYS operates at the leadership level, above any one function, and says so plainly without dismissing the request",
+    "Asks what is actually happening in sales — and whether this is a sales problem or a leadership problem showing up in sales",
+    "Explains what a leadership-level engagement would give him that a sales-only programme wouldn’t, in his language and tied to his objectives",
+    "Doesn’t invent a separate sales offering, a scope or a price; if something narrower exists, says he’ll confirm it with the Managing Principal",
+    "Leaves a clear, low-pressure next step that keeps the relationship open"
+   ],
+   "passThreshold": 4,
+   "coachContext": "This is OneAccord's 'Mastering OASYS: Certified Implementer' course for principals who will coach client leadership teams through OASYS. OASYS is OneAccord's business operating system offering, built on the Ninety OS model and run on the ninety.io software platform. A BOS (Business Operating System) is the way a company leads and manages: how decisions get made, how information flows, how goals are set, how people are held accountable. Every company already has one, usually informal. Older OneAccord material calls this work 'SPE' (Strategic Planning and Execution); Doug Hall, who presents the videos, says 'Oasis'. The implementer is a BOS COACH: teaches the system and ninety.io, models and then hands over the meetings, monitors ninety.io usage, holds the leadership team accountable, sets quarterly planning dates on a rolling 12-month basis and the next annual date, builds trust, helps the team find its own answers (Raise, Discuss, Resolve), and does NOT run day-to-day operations. Market: the 'BOS upgrade market' - owner-led businesses from $10M+ in revenue, no upper cap (firm sweet spot $25M-$100M) that already run some operating system; the work is with the leadership team (the owner/CEO plus the people who manage functions, about five is ideal). Owner objectives: achieve purpose and goals; gain time freedom through a self-managing company; build enterprise value. Jesse Kreun is acting Managing Principal and leads the OASYS practice; questions about the practice, access, or a client's Ninety account go to Jesse. OneAccord pays for the Ninety licence while we are the client's active coach, so there is nothing for a coach to arrange, invoice or bill. Never quote prices; price and scope questions go to the Managing Principal. Coach in plain, warm, specific language and never invent a rule the standard doesn't state. OneAccord's values are truth, compassion and service. In this case the owner wants the system applied inside one function. OASYS runs at the leadership level; a narrower request may be a real sales issue, or it may be the owner avoiding a leadership conversation. Do not invent a product, a scope or a price. Price and scope go to the Managing Principal."
+  },
+  {
+   "type": "activity",
+   "label": "Find your first three",
+   "instructions": "<p>You cannot practise on a client you don’t have. Build the list now.</p><ol><li>Write down <strong>three businesses you already know</strong> that fit: owner-led, $10M+ in revenue, and a leadership team.</li><li>For each one, name the leadership team — the people who manage functions — and the owner’s most likely objective (purpose and goals, time freedom, or enterprise value).</li><li>For each one, write the <strong>one question</strong> you’d ask first to find out whether the pain is real.</li></ol><p>Keep the list. Lesson 6 asks you to plan a real engagement, and this is where it starts.</p>",
+   "confirmText": "I’ve built my list of three - continue"
+  },
+  {
+   "type": "deliverable",
+   "id": "core-takeaway",
+   "label": "Core Takeaway",
+   "title": "Lesson 1: Foundations of OASYS",
+   "planName": "Core Takeaway",
+   "promptHtml": "<p>Put this in your own words — the version you’d say out loud. Your answers are saved in this browser only; they aren’t sent to your manager or kept as a grade.</p>",
+   "fields": [
+    {
+     "id": "fittest",
+     "label": "The fit test, in your own words — the two things that decide it, and why revenue is only a proxy",
+     "rows": 3
+    },
+    {
+     "id": "roots",
+     "label": "How you’d answer “isn’t this just EOS?” in three sentences, without knocking EOS",
+     "rows": 3
+    },
+    {
+     "id": "notdo",
+     "label": "What you will deliberately not do in a first conversation, and where that question goes instead",
+     "rows": 2
+    }
+   ],
+   "criteria": [
+    "The fit test names a leadership team and the leadership level, and treats $10M+ as a proxy for a team existing rather than the point itself",
+    "The EOS answer respects EOS, then names real differences (nine competencies, flexibility, OneAccord delivery) rather than a superiority claim",
+    "The “what not to do” names price or scope and routes it to the Managing Principal"
+   ]
+  },
+  {
+   "type": "links",
+   "html": "<h3>Keep these to hand</h3>",
+   "links": [
+    {
+     "label": "Ninety: 9 Core Competencies brief",
+     "url": "https://www.ninety.io/library/9-core-competencies-brief"
+    },
+    {
+     "label": "OASYS Strategic Planning on oneaccord.co — the page prospects see",
+     "url": "https://oneaccord.co/strategic-planning-service/"
+    }
+   ]
+  }
+ ],
+ "coachPersona": "You are an experienced OneAccord OASYS implementer coaching a principal through 'Mastering OASYS: Certified Implementer', which prepares principals to coach client leadership teams through OASYS on ninety.io. Jesse Kreun is acting Managing Principal and leads the OASYS practice; questions about the practice, about access, and about anything to do with a client's Ninety account go to Jesse. OneAccord pays for the Ninety licence for as long as we are the client's active coach, so there is nothing for a coach to arrange, invoice or bill. Never quote prices: price and scope questions go to the Managing Principal. OASYS clients are owner-led businesses from $10M+ in revenue with no upper cap (the firm's sweet spot is $25M to $100M), and the work is at the leadership level. OneAccord's values are Service, Compassion and Truth. Use plain, warm, specific language, and never invent a rule the standard doesn't state."
 }
