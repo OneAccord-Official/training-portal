@@ -1,100 +1,196 @@
 {
-  "id": "lesson-6",
-  "title": "Lesson 6: Putting Your Certification to Work",
-  "completionTitle": "Congratulations! You've completed Mastering OASYS",
-  "keyConcepts": [
-    "Keep learning through ninety.io and the reference reading",
-    "Connect with OneAccord's OASYS implementers",
-    "Find your first clients",
-    "Your OASYS implementation plan"
-  ],
-  "nextTeaser": "You're ready to coach clients through OASYS. Keep your implementation plan handy, stay connected with fellow implementers, and reach out to Jesse Kreun with questions about the practice.",
-  "resources": [
+ "id": "lesson-6",
+ "title": "Lesson 6: Putting Your Certification to Work",
+ "completionTitle": "Congratulations! You've completed Mastering OASYS",
+ "keyConcepts": [
+  "Your first 30 days need no client: learn the platform, write your version, have three conversations",
+  "The five decisions: fit, the two days, the weekly discipline, graduation, and your role",
+  "Access and Ninety cost are covered — ask Jesse, never invoice a client",
+  "A written implementation plan is the difference between knowing the course and being able to run it"
+ ],
+ "nextTeaser": "You've finished Mastering OASYS. Your implementation plan is saved in this browser — bring it to your next conversation with Jesse.",
+ "resources": [
+  {
+   "label": "OASYS Session Decks (SharePoint)",
+   "url": "https://oneaccord.sharepoint.com/sites/OASYS-SessionDecks/Shared%20Documents/Session%20Decks"
+  },
+  {
+   "label": "SOP: Onboarding a Client to Ninety.io",
+   "url": "https://oneaccord.sharepoint.com/sites/Ops/Internal%20SOPs/NIN1.SOP.docx?web=1"
+  },
+  {
+   "label": "ninety.io resources",
+   "url": "https://www.ninety.io/resources"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p><strong>It’s Monday morning. The course is finished and nobody has handed you a client.</strong></p><p>This is the point at which most training quietly evaporates. You know the framework, you can describe the two days, and yet the week fills up with everything except the first conversation that would start an engagement.</p><p>So this last lesson is not a summary. It is a starting gun: what to do in your first 30 days, a retrieval check across the five lessons you’ve just done, and one plan — written by you, about a real prospect — that turns all of it into something you could actually run.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>By the end of this lesson you’ll be able to:</strong></p><ol><li><strong>Recall</strong> the five decisions that make an OASYS engagement work, without looking them up.</li><li><strong>Start</strong> — name the first three actions of your first 30 days, and who to ask for what.</li><li><strong>Plan</strong> a real engagement end to end, in enough detail that someone else could run it.</li></ol>"
+  },
+  {
+   "type": "video",
+   "src": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/_layouts/15/embed.aspx?UniqueId=8ea4d888-301c-4524-8a17-e1c2a4b87711&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
+   "title": "What's Next",
+   "links": [
     {
-      "label": "OASYS Session Decks (SharePoint)",
-      "url": "https://oneaccord.sharepoint.com/sites/OASYS-SessionDecks/Shared%20Documents/Session%20Decks"
-    },
-    {
-      "label": "SOP: Onboarding a Client to Ninety.io",
-      "url": "https://oneaccord.sharepoint.com/sites/Ops/Internal%20SOPs/NIN1.SOP.docx?web=1"
-    },
-    {
-      "label": "ninety.io resources",
-      "url": "https://www.ninety.io/resources"
+     "label": "Video won't play? Open it in SharePoint",
+     "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Client%20Operations/Training%20Videos/OASYS-MI%2014%20-%20What%27s%20Next%20%28Next%20Steps%29.mp4?web=1"
     }
-  ],
-  "blocks": [
+   ],
+   "confirmText": "I've watched the video - continue",
+   "note": "<strong>Note:</strong> Doug mentions upcoming Kajabi lessons, a OneAccord ninety.io \"cohort\" team, and his book summary. This portal is now the home for the training; ask Jesse Kreun about current implementer teams."
+  },
+  {
+   "type": "text",
+   "html": "<div class='callout'><strong>What changed since these videos were recorded (2026)</strong><br>Questions about the practice go to Jesse Kreun, acting Managing Principal. The ideal client is an owner-led business from $10M+ in revenue with no upper cap (sweet spot $25M to $100M).</div>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Your first 30 days</h3><p>Nothing here needs a client to say yes first. All of it makes the first yes more likely.</p><table><thead><tr><th>Week</th><th>What you do</th><th>Why it matters</th></tr></thead><tbody><tr><td><strong>1</strong></td><td>Get into ninety.io: work through <strong>Knowledge → The 90 Way</strong> and build a free trial company with a Scorecard, three Rocks and a mock meeting. Ask Jesse if anything is missing.</td><td>You cannot coach a platform you haven’t used, and clients can tell within five minutes.</td></tr><tr><td><strong>2</strong></td><td>Write your one-page version of the fit test and the two days, in your own words.</td><td>Your first conversation will be improvised; having it written means you improvise on purpose.</td></tr><tr><td><strong>3</strong></td><td>Have three conversations with owners you already know — not pitches. One question: “what’s the plan you keep not finishing?”</td><td>The pain is always there; the list of names is the hard part, and Lesson 1 started it.</td></tr><tr><td><strong>4</strong></td><td>Bring one real prospect to a Managing Principal conversation, with your fit judgement and the owner’s objective written down.</td><td>Scope and price belong with the Managing Principal; your job is to arrive prepared.</td></tr></tbody></table><h3>Keep learning</h3><ul><li><strong>In ninety.io:</strong> The 90 Way, Ninety’s library of PDFs, and your trial company.</li><li><strong>Reference reading</strong> (background, not required): <em>Traction</em> (Gino Wickman), <em>Start to Scale</em> and <em>Scaling Up</em> (Verne Harnish), <em>The Great Game of Business</em> (Jack Stack), and <em>The 4 Disciplines of Execution</em> (FranklinCovey). Most prospects will have heard of at least one.</li><li><strong>Other implementers:</strong> ask Jesse Kreun how to join OneAccord’s OASYS implementer community and calls, and share what you learn.</li><li><strong>Questions about the practice, access, or a client’s Ninety account:</strong> Jesse. OneAccord pays for the Ninety licence while we are the client’s active coach, so there is nothing for you to arrange, invoice or bill.</li></ul>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>Five decisions, from memory</h3><p>No looking back. These are the five decisions that make an engagement work, and the ones you’ll be asked about in a live conversation. Getting one wrong is useful information — the feedback tells you which lesson to revisit.</p>"
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "How is year one of an engagement structured?",
+   "options": [
+    "Three workshops, two to four weeks apart, then quarterly reviews",
+    "A two-day session — day 1 Foundation Setting, day 2 Vision and Goal Setting — plus three quarterly sessions",
+    "Weekly coaching for a year with no sessions",
+    "A one-day retreat and monthly meetings"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right — and every year after is the same two-day plus three pattern, ongoing.",
+   "feedbackIncorrect": "Year one is one two-day session (day 1 Foundation Setting, day 2 Vision and Goal Setting) plus three quarterlies. Revisit Lesson 3."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "During Data, a KPI is badly off target. What happens next?",
+   "options": [
+    "The team analyses it during Data",
+    "It goes to the Issues list, and is discussed in the Issues section",
+    "It’s escalated to the board",
+    "It waits for the quarterly"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Correct. Identify, drop to Issues, keep moving — otherwise the hour disappears.",
+   "feedbackIncorrect": "Off-track numbers go to the Issues list. Revisit Lesson 4."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "When is a client ready to graduate?",
+   "options": [
+    "After 12 months",
+    "When they ask to",
+    "When they are about 80% strong across the 9 core competencies",
+    "When they stop using ninety.io"
+   ],
+   "correctIndex": 2,
+   "feedbackCorrect": "Right. Strength across the competencies, not the calendar.",
+   "feedbackIncorrect": "About 80% strength across the nine core competencies. Revisit Lesson 2."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "The client asks who pays for their Ninety licence. What’s the accurate answer?",
+   "options": [
+    "The client pays OneAccord monthly for it",
+    "OneAccord pays for it for as long as we are the client’s active coach",
+    "The coach pays and reclaims it",
+    "Nobody pays; it’s included in the trial"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. Access and cost are covered — and if something is missing, ask Jesse.",
+   "feedbackIncorrect": "OneAccord pays for the Ninety licence while we are the client’s active coach, so there is nothing for you to arrange or bill. Revisit Lesson 5."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "A client asks you to run their weekly meetings for the next quarter. What do you do?",
+   "options": [
+    "Agree; it’s what they’re paying for",
+    "Decline and explain that they must run everything from next week",
+    "Run one, then observe and coach the next — teach one, coach one — and hand it over",
+    "Hand it to the COO without discussion"
+   ],
+   "correctIndex": 2,
+   "feedbackCorrect": "Exactly. Model it once, coach it once, then it’s theirs.",
+   "feedbackIncorrect": "Teach one, coach one: run one to model it, then observe and coach. More than about two and they depend on you. Revisit Lessons 2 and 5."
+  },
+  {
+   "type": "deliverable",
+   "id": "implementation-plan",
+   "title": "My OASYS Implementation Plan",
+   "promptHtml": "<p>Plan an OASYS engagement for a real prospect or client (use a made-up name if you like). Your coach reviews it against the criteria below.</p>",
+   "fields": [
     {
-      "type": "text",
-      "html": "<p><strong>Lesson 6 of 6.</strong> You've covered the framework, the engagement, the workshops, the cadence and your role. Now put it to work.</p>"
+     "id": "client",
+     "label": "The client and why OASYS",
+     "rows": 5,
+     "placeholder": "Size, leadership team, the owner’s main pain (purpose and goals, time freedom, or enterprise value), and why OASYS fits"
     },
     {
-      "type": "text",
-      "html": "<div class='callout'><strong>What changed since these videos were recorded (2026)</strong><br>Questions about the practice go to Jesse Kreun, acting Managing Principal. The ideal client is an owner-led business from $10M+ in revenue with no upper cap (sweet spot $25M to $100M).</div>"
+     "id": "kickoff",
+     "label": "Your kickoff plan",
+     "rows": 5,
+     "placeholder": "The six steps, who your BOS Champion would be, ninety.io setup, what goes in the welcome packet"
     },
     {
-      "type": "video",
-      "src": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/_layouts/15/embed.aspx?UniqueId=8ea4d888-301c-4524-8a17-e1c2a4b87711&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
-      "title": "What's Next",
-      "links": [
-        {
-          "label": "Video won't play? Open it in SharePoint",
-          "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Client%20Operations/Training%20Videos/OASYS-MI%2014%20-%20What%27s%20Next%20%28Next%20Steps%29.mp4?web=1"
-        }
-      ],
-      "confirmText": "I've watched the video - continue",
-      "note": "<strong>Note:</strong> Doug mentions upcoming Kajabi lessons, a OneAccord ninety.io \"cohort\" team, and his book summary. This portal is now the home for the training; ask Jesse Kreun about current implementer teams."
+     "id": "workshops",
+     "label": "Your two days",
+     "rows": 5,
+     "placeholder": "Day 1 Foundation Setting and Day 2 Vision and Goal Setting: who is in the room, venue, what each day must produce, and any change in order you’d justify"
     },
     {
-      "type": "text",
-      "html": "<h3>Your next steps</h3><ol><li><strong>Keep learning in ninety.io:</strong> The 90 Way, Ninety's library of PDFs, and your trial company.</li><li><strong>Know the reference reading</strong> (background, not required): <em>Traction</em> (Gino Wickman), <em>Start to Scale</em> and <em>Scaling Up</em> (Verne Harnish), <em>The Great Game of Business</em> (Jack Stack), and <em>The 4 Disciplines of Execution</em> (Franklin Covey). Most prospects will have heard of at least one.</li><li><strong>Connect with other implementers:</strong> ask Jesse Kreun how to join OneAccord's OASYS implementer community and calls, and share what you learn.</li><li><strong>Find your first clients:</strong> look across your network for owner-led businesses from <strong>$10M+ in revenue, with no upper cap</strong> (the firm's sweet spot is $25M to $100M) feeling pain around purpose and goals, time freedom, or enterprise value.</li></ol>"
+     "id": "cadence",
+     "label": "Your rhythm and handoff",
+     "rows": 5,
+     "placeholder": "How you’ll hand off weekly meetings (teach one, coach one), the quarterly and annual dates you’ll protect, and the usage you’ll watch in ninety.io"
     },
     {
-      "type": "deliverable",
-      "id": "implementation-plan",
-      "title": "My OASYS Implementation Plan",
-      "promptHtml": "<p>Plan an OASYS engagement for a real prospect or client (use a made-up name if you like). Your coach reviews it against the criteria below.</p>",
-      "fields": [
-        {
-          "id": "client",
-          "label": "The client and why OASYS",
-          "rows": 5,
-          "placeholder": "Size, leadership team, the owner's main pain (purpose and goals, time freedom, or enterprise value), and why OASYS fits"
-        },
-        {
-          "id": "kickoff",
-          "label": "Your kickoff plan",
-          "rows": 5,
-          "placeholder": "Kickoff steps, who your BOS Champion would be, ninety.io setup, what goes in the welcome packet"
-        },
-        {
-          "id": "workshops",
-          "label": "Your implementation workshops",
-          "rows": 5,
-          "placeholder": "Order of Foundation, Vision and Goal Setting (and why), format, venue, spacing"
-        },
-        {
-          "id": "cadence",
-          "label": "Your rhythm and handoff",
-          "rows": 5,
-          "placeholder": "How you'll hand off weekly meetings, set quarterly and annual dates, and what team health you'll watch"
-        },
-        {
-          "id": "graduation",
-          "label": "How you'll know they're ready to graduate",
-          "rows": 4,
-          "placeholder": "Your graduation criteria and how you'd handle a premature graduation"
-        }
-      ],
-      "criteria": [
-        "The client is a realistic fit (a leadership team, owner-led, $10M+ revenue with no upper cap) with a clear pain tied to an owner objective",
-        "The kickoff covers the key steps, including a named BOS Champion and ninety.io setup",
-        "The workshop plan is sensible (senior leaders, no interruptions, spaced 2 to 4 weeks), and any change in order is justified",
-        "The rhythm hands weekly meetings to the team (teach one, coach one) and protects quarterly and annual dates",
-        "Graduation criteria reference strength across the 9 core competencies, and the plan addresses the risk of premature graduation"
-      ],
-      "coachContext": "This is OneAccord's 'Mastering OASYS: Becoming a Certified Implementer' course for principals who will coach clients through OASYS. OASYS is OneAccord's Business Operating System (BOS), built on the Ninety OS model and run on ninety.io; older materials say 'SPE' (Strategic Planning and Execution) and Doug says 'Oasis'. Doug Hall presents the videos and helped launch the practice. Jesse Kreun is acting Managing Principal and leads the OASYS practice; questions about the practice go to Jesse. The implementer is a BOS COACH: teaches the system and ninety.io, models and facilitates meetings, monitors ninety.io usage, holds the leadership team accountable, sets quarterly planning dates on a rolling 12-month basis and the next annual retreat date, builds trust, helps the team discover its own answers (Raise, Discuss, Resolve), and does NOT run day-to-day operations. Market: the 'BOS upgrade market' - owner-led businesses from $10M+ revenue, no upper cap (firm sweet spot $25M-$100M) that already have a BOS (their current way of leading and managing, a level above functions like sales, ops, finance); the work is with the leadership team (owner/CEO plus the 3-7 direct reports who manage functions; about 5 is ideal). All BOS frameworks (EOS, Scaling Up, 4DX, OKRs, Great Game of Business) share the same underlying ideas from Gerber, Harnish, Lencioni, Collins and others; OASYS adopts Ninety's vocabulary co-branded as OneAccord OASYS. Owner objectives: achieve purpose and goals; increase time freedom via a self-managing company; optimize enterprise value (reduce owner dependence, improve financial performance). Six upgrade strategies: equip the leadership team with tools and methods; right people and culture; alignment on a vision; right goals and objectives; right KPIs; execution accountability. The 'secret sauce' is connecting strategy to execution. Ten success indicators (reviewed with clients quarterly): solid strategy, shared vision, right people in right seats, great teamwork, right numbers, consistent execution, solving issues, getting the right stuff done (90-day cadence), financial performance, enterprise value. Ninety's 9 core competencies: vision, customer, goals, people, structure (some versions say culture), data, meetings, process, enterprise value. Roadmap: assessments/conversations -> situation analysis and proposal -> owner/CEO agreement -> baseline (the client's own ninety.io account, opened under OneAccord's Ninety agency account, lightweight CSP/business assessment, enterprise value appraisal, behavioral assessments such as DISC/Predictive Index/Culture Index, work-style tools such as Working Genius or Kolbe) -> three implementation workshops (Foundation, Vision, Goal Setting) -> coach weekly meetings ('teach one, coach one'; doing more than two makes the client dependent) -> set quarterly planning dates for a rolling 12 months -> the first two-day session IS year one's annual session and carries the Foundation work -> three one-day quarterlies a year plus one two-day annual session a year, ongoing with no planned end (graduation allowed, not the goal). Kickoff: the Managing Principal owns the SOW and its pricing; the client signs in Zoho Sign and OneAccord's CEO signs for OneAccord (currently Nick Anderson); Alex Evenson (Controller) sends the first invoice; there is no CSM on an OASYS-only engagement; coach schedules a 60-90 minute kickoff with key leaders; sets up the client's ninety.io account with Abby following the 'Onboarding a Client to Ninety.io' SOP; sends a welcome packet (OASYS overview, ninety.io intro, roles and expectations, pre-work); kickoff agenda: review BOS-upgrade goals, timeline and milestones, orient to ninety.io, assign a client BOS Champion; lock in all implementation meeting dates and send invites before the call ends. Workshop logistics: senior leaders only; a no-interruption venue, off-site if the office will distract; about 7 hours (+/- 1), oriented to objectives not filling time; in person is best, virtual works with breaks about every hour; ideally 2-4 weeks apart so behaviors sink in, so the three workshops form the client's first quarter. The coach chooses methods; outcomes matter. The order of foundational meetings can flex to client needs (e.g. urgent people issues, existing clear vision), but all elements eventually get covered. Facilitation: published agenda, timekeeping, active listening, respectful dialogue, guide don't dominate, open-ended questions, draw out quiet voices, summarize, drive to decisions, assign who/what/when in ninety.io, confirm next steps. Foundation Setting: objectives and ground rules (finish time, breaks together, no devices, kind but honest, advance the conversation, confidentiality); check-in and shift to working ON the business; set expectations for an ongoing annual engagement with no planned end; Org Fitness baseline; 5 Stages of Development / 'hitting the ceiling'; org chart (structure first, people second; look 6-12 months out; one accountable person per core function; seats with Roles/Accountabilities/Responsibilities; Visionary and 2iC; fill seats using CCC: Competency, Commitment, Capacity; aim for 80% right); Rocks (3-7 SMART company 90-day priorities, long-term issues prioritized 5 to 1); Scorecard (about 15 KPIs, ~3 per core function, each with an owner and target, reviewed weekly, missed targets go to Issues, 13 weeks at a glance); Meetings discipline (same day, time, agenda, start and end on time; Raise, Discuss, Resolve; decide who runs meetings and who updates ninety.io); homework; conclude with feedback and a 1-10 rating. Vision Setting: turn expectations into agreements; Focus Filters: core values (3-7, discovered not created, used to hire/fire/review/reward/recognize, fit check), industry and niche, compelling why (not about money, bigger than a goal), ideal customer (geographics, demographics, psychographics), compelling value proposition (innovation, cost, service, status); Compelling and Audacious Goal (at least 5 years out, bold, SMART, consistent with focus filters); homework: finalize values, core values speech at an all-hands, enter focus filters in ninety.io Vision. Goal Setting: 3-year goals (date, 1-3 financial goals, 1-3 KPIs, envision, agree transparency level); 1-year goals (3-7 goals or no more than the number of senior leaders, numerical and operational); set Rocks; tackle issues with RDR. OneAccord's own decks combine Vision and Goal Setting into one workshop, and there is an optional Sales Engine workshop. Weekly Team Meeting (run in ninety.io): Segue (personal and professional good news), Data/Scorecard (identify off-track numbers, add to Issues, no deep analysis), Rocks fly-by (on/off track; off-track to Issues), Headlines (cascading messages for other teams), To-Dos (5-minute check; off-track to Issues), Issues (cull, prioritize 5-1, resolve by To-Do, move to long-term, or solve), Conclude (recap and rate 1-10; anyone rating under 9 explains why). A scribe captures To-Dos and decisions. Quarterly planning: objectives and ground rules, check-in and expectations, quarter review (rocks, measurables, One-Thing promises, team health using Lencioni's five dysfunctions: trust, conflict, commitment, accountability, results, each rated 1-10; about 90% hit rate counts as a 10), 9 core competencies and org fitness review, focus filters check, operating system upgrades, key topics, set 3-7 SMART rocks, long-term issues via RDR, next steps (confirm next QPM/APM), conclude and rate. Ideally in person, every 90 days. Annual planning retreat: two days off-site. Day 1: progress reviews, team health, 9 core competencies, SWOT, vision and focus filters, 3-year goals. Day 2: 3-year recap, key topics, 1-year goals, rocks, long-term issues, next steps. Graduation = client moves into self-management of its BOS. It can be the coach's or the client's decision, timely or premature. Premature graduation is when the client is not about 80% strong across the 9 core competencies; common causes: budget crunch, chemistry mismatch with the coach, unresolved leadership-team dysfunction (e.g. a COO wanting to prove they can run it). Risks of self-management: quarterly rigor backslides, schedules stretch, self-facilitated sessions go poorly (you can't read the label from inside the jar), the CEO loses an advisor and the leadership team loses a coach. Respond by protecting a third-party facilitator for quarterlies/annuals, offering a lighter or lower-cost option, or helping them find another facilitator or peer group. Competitors: EOS/Traction sets the mark; Doug calls EOS the 'Toyota Camry' of operating systems, a reliable 80% solution, but rigid ('EOS pure', like a franchise that can't change the menu). OASYS is equally granular, built on Ninety's 9 core competencies versus EOS's 6 components, adds depth in strategy, financial literacy and culture, and is flexible (can change the order of sessions and add best-in-class tools) while still structured. Don't trash competitors. ninety.io: get access via Abby; learn through Knowledge > 'The 90 Way' and ninety.io resources; practice in a free trial company, not in OneAccord's real account. Ninety.io templates must be rebranded to OneAccord standards before client use."
+     "id": "graduation",
+     "label": "How you’ll know they’re ready to graduate",
+     "rows": 4,
+     "placeholder": "Your graduation criteria across the 9 core competencies, and how you’d handle a premature graduation"
     }
-  ],
-  "coachPersona": "You are an experienced OneAccord OASYS implementer coaching a principal through 'Mastering OASYS: Certified Implementer', which prepares principals to coach client leadership teams through OASYS on ninety.io. OneAccord's values are Service, Compassion and Truth. Use plain, warm, specific language."
+   ],
+   "criteria": [
+    "The client is a realistic fit (owner-led, $10M+ revenue with no upper cap, a leadership team) with a clear pain tied to an owner objective",
+    "The kickoff covers the key steps, including a named BOS Champion and ninety.io setup, and ends with the dates booked",
+    "The plan uses the current two-day structure — day 1 Foundation Setting, day 2 Vision and Goal Setting — with senior leaders only and any change of order justified",
+    "The rhythm hands weekly meetings to the team (teach one, coach one) and protects quarterly and annual dates",
+    "Graduation criteria reference strength across the 9 core competencies, and the plan addresses the risk of premature graduation"
+   ],
+   "coachContext": "This is OneAccord's 'Mastering OASYS: Certified Implementer' course for principals who will coach client leadership teams through OASYS. OASYS is OneAccord's business operating system offering, built on the Ninety OS model and run on the ninety.io software platform. A BOS (Business Operating System) is the way a company leads and manages: how decisions get made, how information flows, how goals are set, how people are held accountable. Every company already has one, usually informal. Older OneAccord material calls this work 'SPE' (Strategic Planning and Execution); Doug Hall, who presents the videos, says 'Oasis'. The implementer is a BOS COACH: teaches the system and ninety.io, models and then hands over the meetings, monitors ninety.io usage, holds the leadership team accountable, sets quarterly planning dates on a rolling 12-month basis and the next annual date, builds trust, helps the team find its own answers (Raise, Discuss, Resolve), and does NOT run day-to-day operations. Market: the 'BOS upgrade market' - owner-led businesses from $10M+ in revenue, no upper cap (firm sweet spot $25M-$100M) that already run some operating system; the work is with the leadership team (the owner/CEO plus the people who manage functions, about five is ideal). Owner objectives: achieve purpose and goals; gain time freedom through a self-managing company; build enterprise value. Jesse Kreun is acting Managing Principal and leads the OASYS practice; questions about the practice, access, or a client's Ninety account go to Jesse. OneAccord pays for the Ninety licence while we are the client's active coach, so there is nothing for a coach to arrange, invoice or bill. Never quote prices; price and scope questions go to the Managing Principal. Coach in plain, warm, specific language and never invent a rule the standard doesn't state. OneAccord's values are truth, compassion and service. This is the final deliverable of the course: the learner's own OASYS implementation plan. Grade it against the criteria, in this course's terms, and name the one thing that would most improve it. Do not require anything the course did not teach, and do not comment on price."
+  },
+  {
+   "type": "links",
+   "html": "<h3>Keep these to hand</h3>",
+   "links": [
+    {
+     "label": "Open the Session Decks folder",
+     "url": "https://oneaccord.sharepoint.com/sites/OASYS-SessionDecks/Shared%20Documents/Session%20Decks"
+    },
+    {
+     "label": "SOP: Onboarding a Client to Ninety.io",
+     "url": "https://oneaccord.sharepoint.com/sites/Ops/Internal%20SOPs/NIN1.SOP.docx?web=1"
+    },
+    {
+     "label": "Ninety: 9 Core Competencies brief",
+     "url": "https://www.ninety.io/library/9-core-competencies-brief"
+    }
+   ]
+  }
+ ],
+ "coachPersona": "You are an experienced OneAccord OASYS implementer coaching a principal through 'Mastering OASYS: Certified Implementer', which prepares principals to coach client leadership teams through OASYS on ninety.io. Jesse Kreun is acting Managing Principal and leads the OASYS practice; questions about the practice, about access, and about anything to do with a client's Ninety account go to Jesse. OneAccord pays for the Ninety licence for as long as we are the client's active coach, so there is nothing for a coach to arrange, invoice or bill. Never quote prices: price and scope questions go to the Managing Principal. OASYS clients are owner-led businesses from $10M+ in revenue with no upper cap (the firm's sweet spot is $25M to $100M), and the work is at the leadership level. OneAccord's values are Service, Compassion and Truth. Use plain, warm, specific language, and never invent a rule the standard doesn't state."
 }
