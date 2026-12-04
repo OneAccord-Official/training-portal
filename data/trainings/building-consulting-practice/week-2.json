@@ -1,170 +1,207 @@
 {
-  "id": "week-2",
-  "title": "Week 2: Entrepreneurial Seasons",
-  "coachPersona": "You are an experienced OneAccord Managing Principal coaching a new principal through 'Building a Consulting Practice in OneAccord', the 12-week onboarding that follows Discovery Day. OneAccord's brand promise is 'We make companies more valuable' and its values are Service, Compassion and Truth. You are a mentor and sounding board, not a judge. Use plain, warm, specific language.",
-  "completionTitle": "You've completed Week 2",
-  "keyConcepts": [
-    "Owners need different help as they start, scale and exit",
-    "Different referral partners see owners at each stage",
-    "Tailor your value proposition to the owner's stage and to the partner"
-  ],
-  "nextTeaser": "Next, Week 3 turns inward: values-based leadership, with a story from Nick Anderson.",
-  "nextLessonId": "week-3",
-  "resources": [
+ "id": "week-2",
+ "title": "Week 2: Entrepreneurial Seasons",
+ "completionTitle": "You've completed Week 2",
+ "keyConcepts": [
+  "Owners need different help as they start, scale and exit",
+  "Different referral partners see owners at each stage",
+  "Match the value proposition to the season, and to what the partner gets",
+  "The outcome is always value; the words change with the season"
+ ],
+ "nextTeaser": "Next, Week 3 turns inward: values-based leadership, with a story from Nick Anderson.",
+ "nextLessonId": "week-3",
+ "resources": [
+  {
+   "label": "OA Principal Evaluation Form (Word)",
+   "url": "https://oneaccord.sharepoint.com/sites/HowtoOneAccord/Shared%20Documents/General/1.%20Building%20a%20Consulting%20Practice%20at%20OneAccord%20(How%20To%20OneAccord)/Weekly%20Attachments/OA%20Principal%20Evaluation%20Form.docx?web=1"
+  },
+  {
+   "label": "Week 2 Worksheet",
+   "url": "https://oneaccord.sharepoint.com/sites/HowtoOneAccord/Shared%20Documents/General/1.%20Building%20a%20Consulting%20Practice%20at%20OneAccord%20(How%20To%20OneAccord)/Weekly%20Attachments/Week%202%20-%20Worksheet.pdf"
+  }
+ ],
+ "coachPersona": "You are an experienced OneAccord Managing Principal coaching a new principal through 'Building a Consulting Practice in OneAccord', the 12-week onboarding that follows Discovery Day. OneAccord's brand promise is 'We make companies more valuable' and its values are Service, Compassion and Truth. You are a mentor and sounding board, not a judge. Never quote prices or fees: price, scope and any referral-fee question go to the Managing Principal. Use plain, warm, specific language, and never invent a rule the course doesn't state.",
+ "blocks": [
+  {
+   "type": "text",
+   "html": "<p>Two names on your list. The first is a commercial banker who meets owners when they're raising their first real money — young companies, big plans, thin management. The second is a wealth advisor whose clients are mostly owners in their sixties, thinking about what happens when they stop.</p><p>You have time for one call this week. Both are worth knowing, but only one of them is hearing the question you're best placed to answer right now, and the value proposition that lands with each is different. Say the wrong one and you're another consultant describing services. Say the right one and you're the person who understands what their client is actually wrestling with.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<p><strong>This week's goal</strong> — about 20 minutes, plus your field assignments. By the end you'll be able to:</p><ul><li>name the three seasons of an owner's business and what each one turns on</li><li>match your value proposition to the owner's season, not to your own skill list</li><li>explain what a given partner gets out of the relationship, in their terms</li></ul>"
+  },
+  {
+   "type": "video",
+   "src": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/_layouts/15/embed.aspx?UniqueId=d4a1e3cd-4ebe-466f-a86e-4fad27af2bb7&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
+   "title": "Ted Marquis, Marq Enterprises (1:03)",
+   "links": [
     {
-      "label": "OA Principal Evaluation Form (Word)",
-      "url": "https://oneaccord.sharepoint.com/sites/HowtoOneAccord/Shared%20Documents/General/1.%20Building%20a%20Consulting%20Practice%20at%20OneAccord%20(How%20To%20OneAccord)/Weekly%20Attachments/OA%20Principal%20Evaluation%20Form.docx?web=1"
-    },
-    {
-      "label": "Week 2 Worksheet",
-      "url": "https://oneaccord.sharepoint.com/sites/HowtoOneAccord/Shared%20Documents/General/1.%20Building%20a%20Consulting%20Practice%20at%20OneAccord%20(How%20To%20OneAccord)/Weekly%20Attachments/Week%202%20-%20Worksheet.pdf"
+     "label": "Video won't play? Open it in SharePoint",
+     "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Client%20Operations/Training%20Videos/BCP%2003%20-%20Ted%20Marquis.mp4?web=1"
     }
-  ],
-  "blocks": [
+   ],
+   "confirmText": "I've watched the video - continue",
+   "note": "<strong>As you watch:</strong> note Ted's milestones, the challenges at each stage, and where outside guidance made a difference."
+  },
+  {
+   "type": "text",
+   "html": "<h3>Seasons of a business</h3><table><thead><tr><th>Stage</th><th>What owners wrestle with</th><th>Who sees them first</th></tr></thead><tbody><tr><td><strong>Starting out</strong></td><td>Focus, cash, first hires, building a repeatable offer</td><td>Bankers, CPAs, attorneys, insurance agents</td></tr><tr><td><strong>Scaling up</strong></td><td>Leadership team, systems, sales engine, the owner as bottleneck</td><td>CPAs, bankers, peer groups, wealth advisors</td></tr><tr><td><strong>Planning an exit</strong></td><td>Value, owner dependency, succession, taxes, deal structure</td><td>Wealth advisors, M&A advisors, estate attorneys, CPAs</td></tr></tbody></table><p>Adaptability and strategic planning matter at every stage, and outside guidance is most valuable at the transitions. Your job is to know which partners see owners at each stage, and to offer those partners something valuable too.</p>"
+  },
+  {
+   "type": "text",
+   "html": "<h3>The same skill, aimed two ways</h3><p><strong>To the banker</strong>, whose clients are scaling and whose risk is a company that outgrows its founder: <em>\"The owners you lend to usually hit the same wall around year four — the business needs a leadership team and the owner is still in every decision. We build that layer with them. It makes your borrower steadier and it makes the next loan conversation easier.\"</em></p><p><strong>To the wealth advisor</strong>, whose clients are asking what the business is worth: <em>\"Your clients keep asking what the company is worth. The honest answer usually includes a discount for how much still runs through them — often twenty percent or more. That discount is fixable, but it takes a couple of years. The owners who start early keep more of what they built.\"</em></p><p><strong>What changes between them:</strong> the season, the worry, and the number that matters. What stays the same: the outcome is always value, and the partner is always the person who looks good for introducing you.</p><p><strong>What to avoid:</strong> a list of every service you offer. The partner can't repeat a menu to a client; they can repeat one clear sentence about a problem they've seen.</p>"
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "A wealth advisor's clients are mostly owners in their 60s thinking about retirement. Which message is most likely to resonate with the advisor?",
+   "options": [
+    "We can help their clients' businesses grow faster next year",
+    "We can help increase what the business is worth, and what the owner actually receives, before a sale",
+    "We can lower their clients' tax bill this year",
+    "We offer a discount for referrals"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. For owners nearing an exit, value and owner dependency are the issue, and that matters to their advisor too.",
+   "feedbackIncorrect": "For exiting owners, the message is value: reducing owner dependency and preparing the business before a sale."
+  },
+  {
+   "type": "question",
+   "format": "mcq",
+   "prompt": "An owner you've just met describes her company: forty staff, a leadership team that meets weekly, sales growing faster than she can hire, and her own week spent approving everything. Which season is she in, and what does she need most?",
+   "options": [
+    "Starting out — she needs cash discipline and a repeatable offer",
+    "Scaling up — she needs to get out of the approval queue and build the layer beneath her",
+    "Planning an exit — she needs a valuation and a broker",
+    "None of these; forty staff is too small for this conversation"
+   ],
+   "correctIndex": 1,
+   "feedbackCorrect": "Right. A leadership team exists but the owner is still the bottleneck. That's the scaling season, and the work is the layer beneath her.",
+   "feedbackIncorrect": "Look at where the constraint sits: the team exists, growth is real, and she is still the approval queue. That's scaling up. Selling comes later, and cash-and-first-hires was years ago."
+  },
+  {
+   "type": "activity",
+   "label": "Map your partners and value propositions",
+   "instructions": "<p>Use the <a href='https://oneaccord.sharepoint.com/sites/HowtoOneAccord/Shared%20Documents/General/1.%20Building%20a%20Consulting%20Practice%20at%20OneAccord%20(How%20To%20OneAccord)/Weekly%20Attachments/Week%202%20-%20Worksheet.pdf' target='_blank' rel='noopener'>Week 2 Worksheet</a>, or a blank page:</p><ul><li>List potential referral partners (CPAs, wealth advisors, M&A advisors and others) who already have the trust of owners.</li><li>For early-stage, growing and exiting owners, note the specific services and expertise you'd bring.</li><li>For each partner type, write how you'd explain the value to them and to their clients.</li></ul>",
+   "confirmText": "I've mapped my partners and value propositions"
+  },
+  {
+   "type": "scenario",
+   "id": "scenario",
+   "promptHtml": "<p>You're meeting an M&A advisor for the first time. He says: <em>\"Half the owners who call me aren't ready to sell. Their companies would get crushed in diligence. I usually tell them to come back in two years.\"</em></p><p>How do you respond, and what would you propose?</p>",
+   "rubric": [
+    "Asks questions to understand what makes those owners 'not ready' (owner dependency, financials, management depth, etc.)",
+    "Connects OneAccord's work to his problem: preparing companies so they're worth more and sell more cleanly",
+    "Shows value for him as well as the owner (better deals, clients come back ready, he stays the trusted advisor)",
+    "Suggests a concrete way to work together, such as a referral process or a joint conversation with one of those owners"
+   ],
+   "passThreshold": 3,
+   "coachContext": "Course: OneAccord's 'Building a Consulting Practice in OneAccord', a 12-week onboarding for newly joined Principals that follows Discovery Day. Weekly rhythm: a short lesson with video, field assignments in the real world, a check-in the learner writes into their Coaching Journal, and a 30-minute call with their coach, an assigned Managing Principal. Field assignments across the course: Team Integration (weeks 1-5, meet a new Principal each week); Developing Your Referral Network (weeks 1-4 and 9-12, four referral-partner conversations per round, each observed by someone who completes the OA Principal Evaluation Form); Prospect Discovery (weeks 5-8, practice discovery conversations with a CEO connection, investigating needs rather than selling). Target: at least eight referral-partner appointments over the course. OneAccord's brand promise is 'We make companies more valuable'; values are Service, Compassion and Truth. The firm's edge is a team of proven operators who bring the right expertise at the right time, not one consultant who is good at everything. Owner dependency is usually the largest risk discounting a private company's value, often 10-30 percent, and earn-outs shift part of the price to milestones the seller no longer controls. Never quote prices or fees: price, scope and any referral-fee question go to the Managing Principal. The learner's journal answers are read by their human coach; your feedback is coaching, not certification. Week 2 practice: an M&A advisor says half the owners who call him aren't ready to sell. Judge the answer on whether the learner asks what 'not ready' means, connects OneAccord's work to preparing a company for diligence, shows what the advisor gains, and proposes a concrete way to work together. A strong answer is conversational and about ninety seconds; it does not pitch a service list or quote any price."
+  },
+  {
+   "type": "activity",
+   "label": "Field assignment: Referral conversation 2 of 4 (Weeks 1-4)",
+   "instructions": "<p><strong>Observer this week:</strong> the referral partner themselves (a friend or potential partner). Give them the OA Principal Evaluation Form before the meeting and go over it together afterward.</p><ul><li><strong>Who:</strong> a potential partner you've already met once.</li><li><strong>Goal:</strong> deepen the connection. Move from exploring to a balanced exchange where you also explain your role and what OneAccord brings to clients and partners.</li><li><strong>Feedback:</strong> this time the partner fills out the evaluation form. Follow up afterward to talk through their feedback; it shows you're serious about getting better and strengthens the relationship.</li></ul>",
+   "confirmText": "I've scheduled (or held) this week's referral conversation"
+  },
+  {
+   "type": "activity",
+   "label": "Field assignment: Team Integration (2 of 5)",
+   "instructions": "<p>Meet a new OneAccord Principal this week, in person if local or over a virtual coffee. Ask your coach for suggestions. Besides getting to know each other, learn:</p><ul><li>Their main industry experience</li><li>Where most of their industry contacts are</li><li>Their core strengths and expertise</li><li>When you'd bring them into a conversation</li></ul><p>Jot notes afterward so you can introduce them well, and so you remember which of their connections could help you.</p>",
+   "confirmText": "I've scheduled (or met) a Principal this week"
+  },
+  {
+   "type": "deliverable",
+   "id": "journal",
+   "title": "Week 2 Check-in",
+   "label": "Coaching Journal",
+   "planName": "Coaching Journal",
+   "promptHtml": "<p>Capture your Week 2 check-in. It saves to your Coaching Journal, which you'll download before your coaching call. Your AI coach gives quick feedback; your real coach reads it with you.</p>",
+   "fields": [
     {
-      "type": "text",
-      "html": "<p><strong>Week 2.</strong> This week we look at the seasons of an entrepreneur's journey, and who can introduce you to owners at each one.</p>"
+     "id": "vps",
+     "label": "Your value propositions: for early-stage, growing and exiting owners, and for the partners who can connect you (a few bullets)",
+     "rows": 5,
+     "placeholder": "Stage or partner: what you'd offer and how you'd say it"
     },
     {
-      "type": "video",
-      "src": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/_layouts/15/embed.aspx?UniqueId=d4a1e3cd-4ebe-466f-a86e-4fad27af2bb7&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create",
-      "title": "Ted Marquis, Marq Enterprises (1:03)",
-      "links": [
-        {
-          "label": "Video won't play? Open it in SharePoint",
-          "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Client%20Operations/Training%20Videos/BCP%2003%20-%20Ted%20Marquis.mp4?web=1"
-        }
-      ],
-      "confirmText": "I've watched the video - continue",
-      "note": "<strong>As you watch:</strong> note Ted's milestones, the challenges at each stage, and where outside guidance made a difference."
+     "id": "referral",
+     "label": "Referral conversation: who did you meet, who observed, and one piece of feedback you received?",
+     "rows": 3,
+     "placeholder": "Partner, observer, and the most useful feedback"
     },
     {
-      "type": "text",
-      "html": "<h3>Seasons of a business</h3><table><thead><tr><th>Stage</th><th>What owners wrestle with</th><th>Who sees them first</th></tr></thead><tbody><tr><td><strong>Starting out</strong></td><td>Focus, cash, first hires, building a repeatable offer</td><td>Bankers, CPAs, attorneys, insurance agents</td></tr><tr><td><strong>Scaling up</strong></td><td>Leadership team, systems, sales engine, the owner as bottleneck</td><td>CPAs, bankers, peer groups, wealth advisors</td></tr><tr><td><strong>Planning an exit</strong></td><td>Value, owner dependency, succession, taxes, deal structure</td><td>Wealth advisors, M&A advisors, estate attorneys, CPAs</td></tr></tbody></table><p>Adaptability and strategic planning matter at every stage, and outside guidance is most valuable at the transitions. Your job is to know which partners see owners at each stage, and to offer those partners something valuable too.</p>"
+     "id": "team",
+     "label": "Team Integration: which Principal did you meet, and when would you bring them into a conversation?",
+     "rows": 3,
+     "placeholder": "Name, their strengths and contacts, where they'd add value"
     },
     {
-      "type": "activity",
-      "label": "Map your partners and value propositions",
-      "instructions": "<p>Use the <a href='https://oneaccord.sharepoint.com/sites/HowtoOneAccord/Shared%20Documents/General/1.%20Building%20a%20Consulting%20Practice%20at%20OneAccord%20(How%20To%20OneAccord)/Weekly%20Attachments/Week%202%20-%20Worksheet.pdf' target='_blank' rel='noopener'>Week 2 Worksheet</a>, or a blank page:</p><ul><li>List potential referral partners (CPAs, wealth advisors, M&A advisors and others) who already have the trust of owners.</li><li>For early-stage, growing and exiting owners, note the specific services and expertise you'd bring.</li><li>For each partner type, write how you'd explain the value to them and to their clients.</li></ul>",
-      "confirmText": "I've mapped my partners and value propositions"
+     "id": "stood-out",
+     "label": "What stood out to you in your meetings or lessons this week?",
+     "rows": 3,
+     "placeholder": "One or two things that stuck with you"
     },
     {
-      "type": "question",
-      "format": "mcq",
-      "prompt": "A wealth advisor's clients are mostly owners in their 60s thinking about retirement. Which message is most likely to resonate with the advisor?",
-      "options": [
-        "We can help their clients' businesses grow faster next year",
-        "We can help increase what the business is worth, and what the owner actually receives, before a sale",
-        "We can lower their clients' tax bill this year",
-        "We offer a discount for referrals"
-      ],
-      "correctIndex": 1,
-      "feedbackCorrect": "Right. For owners nearing an exit, value and owner dependency are the issue, and that matters to their advisor too.",
-      "feedbackIncorrect": "For exiting owners, the message is value: reducing owner dependency and preparing the business before a sale."
+     "id": "opps",
+     "label": "What opportunities or challenges came up in your practice?",
+     "rows": 3,
+     "placeholder": "Prospects, referral conversations, obstacles, wins"
     },
     {
-      "type": "activity",
-      "label": "Field assignment: Referral conversation 2 of 4 (Weeks 1-4)",
-      "instructions": "<p><strong>Observer this week:</strong> the referral partner themselves (a friend or potential partner). Give them the OA Principal Evaluation Form before the meeting and go over it together afterward.</p><ul><li><strong>Who:</strong> a potential partner you've already met once.</li><li><strong>Goal:</strong> deepen the connection. Move from exploring to a balanced exchange where you also explain your role and what OneAccord brings to clients and partners.</li><li><strong>Feedback:</strong> this time the partner fills out the evaluation form. Follow up afterward to talk through their feedback; it shows you're serious about getting better and strengthens the relationship.</li></ul>",
-      "confirmText": "I've scheduled (or held) this week's referral conversation"
+     "id": "coach-topic",
+     "label": "What would be most helpful to talk through with your coach?",
+     "rows": 3,
+     "placeholder": "The one or two things you want from this week's coaching call"
     },
     {
-      "type": "activity",
-      "label": "Field assignment: Team Integration (2 of 5)",
-      "instructions": "<p>Meet a new OneAccord Principal this week, in person if local or over a virtual coffee. Ask your coach for suggestions. Besides getting to know each other, learn:</p><ul><li>Their main industry experience</li><li>Where most of their industry contacts are</li><li>Their core strengths and expertise</li><li>When you'd bring them into a conversation</li></ul><p>Jot notes afterward so you can introduce them well, and so you remember which of their connections could help you.</p>",
-      "confirmText": "I've scheduled (or met) a Principal this week"
+     "id": "core-takeaway",
+     "rows": 2,
+     "label": "Core takeaway, in your own words — one or two sentences you'd actually say out loud",
+     "placeholder": "Not the lesson's wording: yours"
     },
     {
-      "type": "scenario",
-      "id": "scenario",
-      "promptHtml": "<p>You're meeting an M&A advisor for the first time. He says: <em>\"Half the owners who call me aren't ready to sell. Their companies would get crushed in diligence. I usually tell them to come back in two years.\"</em></p><p>How do you respond, and what would you propose?</p>",
-      "rubric": [
-        "Asks questions to understand what makes those owners 'not ready' (owner dependency, financials, management depth, etc.)",
-        "Connects OneAccord's work to his problem: preparing companies so they're worth more and sell more cleanly",
-        "Shows value for him as well as the owner (better deals, clients come back ready, he stays the trusted advisor)",
-        "Suggests a concrete way to work together, such as a referral process or a joint conversation with one of those owners"
-      ],
-      "passThreshold": 3,
-      "coachContext": "Course structure: an Introduction plus Weeks 1-12. Each week has short lessons with a video, field assignments, a weekly check-in the learner writes into their Coaching Journal, and a 30-minute weekly call with their coach (an assigned Managing Principal). Ongoing field assignments: Team Integration (weeks 1-5: meet a new OneAccord Principal each week and learn their industry experience, where their contacts are, core strengths, and why you'd bring them into a conversation); Developing Your Referral Network (weeks 1-4 and 9-12: four referral-partner conversations per round, each observed by someone who completes the OA Principal Evaluation Form; meeting 1 explores a new partner's needs and goals, meeting 2 deepens the relationship and shares what you do, meeting 3 clarifies when and how they'd refer (referral criteria, a smooth process, your 'work product'), meeting 4 opens a new partner and sets up regular interaction); Prospect Discovery (weeks 5-8: practice discovery conversations with a CEO connection who names one need in advance; the aim is to investigate, not sell, focusing on the questions you ask and relating as an advisor/mentor; the next step is a Client Success Plan or a brief revenue review; if no CEO is available, role-play a case study). Goal: at least eight referral-partner appointments over the course. Referral partners include CPAs, wealth advisors, M&A advisors, bankers, attorneys and others who see owners at every stage (starting, scaling, exiting). Referral network development is the engine of a principal's practice: the source of stability and control, and a revenue stream itself through lead fees. Key ideas: owner dependency is usually the top risk discounting a private company's value (often 10-30%); in the 'Value of Your Business' example a company with $1M sustainable EBITDA at a 5x multiple is worth a potential $5M, a 20% owner-dependency discount takes it to $4M, and other risks (customer concentration, weak pipeline, poor financials, thin management) plus an earn-out can leave about $3M at closing; earn-outs are contingent payments the seller no longer controls. Team: Principals each run a self-sufficient practice but bring in fellow Principals with complementary strengths (1+1=3), pass leads that don't fit (lead fees), and lean on OneAccord's brand, IP and resources. OneAccord serves both sellers (increase value before a sale) and buyers (evaluate and improve an acquisition). Eight components of a practice: client-specific (referral network development, prospect discovery, structuring engagements, client delivery and communication) and practice-specific (practice balance, team involvement, regional goals, corporate standards and best practices). Case studies: a marine-supply retailer (stuck sales, chaos, low morale; working contract for the leadership team, SOPs, hiring and onboarding, one-on-ones, monthly all-hands; revenue about $21M to just under $27M, net income +61%, morale from below 1 to over 4 on a 5-point scale); a quick-lube chain (turnaround after Chapter 11; trained the district managers rather than technicians; 18-month sales goals met in five months; sold to a national competitor, which rehired every DM); Redfern Concrete (family succession; separate then shared objectives; brought in CPA, attorney and wealth advisor; sale price up 70%, lower taxes, manageable payments for the son); an industrial backup-power company (founder bought assets of a business losing $1M a year; OneAccord as fractional COO; culture, training, one-page plan; revenue +$5M and profits tripled in year two); Breakwater Security (revenue realignment: roles, metrics, compensation, sales strategy, inside sales and channels; led to the desired valuation and acquisition)."
-    },
-    {
-      "type": "deliverable",
-      "id": "journal",
-      "title": "Week 2 Check-in",
-      "label": "Coaching Journal",
-      "planName": "Coaching Journal",
-      "promptHtml": "<p>Capture your Week 2 check-in. It saves to your Coaching Journal, which you'll download before your coaching call. Your AI coach gives quick feedback; your real coach reads it with you.</p>",
-      "fields": [
-        {
-          "id": "vps",
-          "label": "Your value propositions: for early-stage, growing and exiting owners, and for the partners who can connect you (a few bullets)",
-          "rows": 5,
-          "placeholder": "Stage or partner: what you'd offer and how you'd say it"
-        },
-        {
-          "id": "referral",
-          "label": "Referral conversation: who did you meet, who observed, and one piece of feedback you received?",
-          "rows": 3,
-          "placeholder": "Partner, observer, and the most useful feedback"
-        },
-        {
-          "id": "team",
-          "label": "Team Integration: which Principal did you meet, and when would you bring them into a conversation?",
-          "rows": 3,
-          "placeholder": "Name, their strengths and contacts, where they'd add value"
-        },
-        {
-          "id": "stood-out",
-          "label": "What stood out to you in your meetings or lessons this week?",
-          "rows": 3,
-          "placeholder": "One or two things that stuck with you"
-        },
-        {
-          "id": "opps",
-          "label": "What opportunities or challenges came up in your practice?",
-          "rows": 3,
-          "placeholder": "Prospects, referral conversations, obstacles, wins"
-        },
-        {
-          "id": "coach-topic",
-          "label": "What would be most helpful to talk through with your coach?",
-          "rows": 3,
-          "placeholder": "The one or two things you want from this week's coaching call"
-        }
-      ],
-      "criteria": [
-        "Answers are specific to the learner's real week (names, meetings, examples), not generic statements",
-        "Field-assignment answers say who they met and capture at least one concrete piece of feedback or takeaway",
-        "The coach check-in identifies at least one concrete topic, challenge or question to talk through"
-      ],
-      "coachContext": "Course structure: an Introduction plus Weeks 1-12. Each week has short lessons with a video, field assignments, a weekly check-in the learner writes into their Coaching Journal, and a 30-minute weekly call with their coach (an assigned Managing Principal). Ongoing field assignments: Team Integration (weeks 1-5: meet a new OneAccord Principal each week and learn their industry experience, where their contacts are, core strengths, and why you'd bring them into a conversation); Developing Your Referral Network (weeks 1-4 and 9-12: four referral-partner conversations per round, each observed by someone who completes the OA Principal Evaluation Form; meeting 1 explores a new partner's needs and goals, meeting 2 deepens the relationship and shares what you do, meeting 3 clarifies when and how they'd refer (referral criteria, a smooth process, your 'work product'), meeting 4 opens a new partner and sets up regular interaction); Prospect Discovery (weeks 5-8: practice discovery conversations with a CEO connection who names one need in advance; the aim is to investigate, not sell, focusing on the questions you ask and relating as an advisor/mentor; the next step is a Client Success Plan or a brief revenue review; if no CEO is available, role-play a case study). Goal: at least eight referral-partner appointments over the course. Referral partners include CPAs, wealth advisors, M&A advisors, bankers, attorneys and others who see owners at every stage (starting, scaling, exiting). Referral network development is the engine of a principal's practice: the source of stability and control, and a revenue stream itself through lead fees. Key ideas: owner dependency is usually the top risk discounting a private company's value (often 10-30%); in the 'Value of Your Business' example a company with $1M sustainable EBITDA at a 5x multiple is worth a potential $5M, a 20% owner-dependency discount takes it to $4M, and other risks (customer concentration, weak pipeline, poor financials, thin management) plus an earn-out can leave about $3M at closing; earn-outs are contingent payments the seller no longer controls. Team: Principals each run a self-sufficient practice but bring in fellow Principals with complementary strengths (1+1=3), pass leads that don't fit (lead fees), and lean on OneAccord's brand, IP and resources. OneAccord serves both sellers (increase value before a sale) and buyers (evaluate and improve an acquisition). Eight components of a practice: client-specific (referral network development, prospect discovery, structuring engagements, client delivery and communication) and practice-specific (practice balance, team involvement, regional goals, corporate standards and best practices). Case studies: a marine-supply retailer (stuck sales, chaos, low morale; working contract for the leadership team, SOPs, hiring and onboarding, one-on-ones, monthly all-hands; revenue about $21M to just under $27M, net income +61%, morale from below 1 to over 4 on a 5-point scale); a quick-lube chain (turnaround after Chapter 11; trained the district managers rather than technicians; 18-month sales goals met in five months; sold to a national competitor, which rehired every DM); Redfern Concrete (family succession; separate then shared objectives; brought in CPA, attorney and wealth advisor; sale price up 70%, lower taxes, manageable payments for the son); an industrial backup-power company (founder bought assets of a business losing $1M a year; OneAccord as fractional COO; culture, training, one-page plan; revenue +$5M and profits tripled in year two); Breakwater Security (revenue realignment: roles, metrics, compensation, sales strategy, inside sales and channels; led to the desired valuation and acquisition)."
-    },
-    {
-      "type": "gameplan",
-      "title": "My Coaching Journal",
-      "docSubtitle": "Building a Consulting Practice in OneAccord",
-      "fileName": "My-Coaching-Journal.doc",
-      "introHtml": "<p>Here's your Coaching Journal so far. <strong>Download it and send it to your coach before your weekly call</strong> (or have it open during the call). Each week adds a new entry.</p>",
-      "sections": [
-        {
-          "title": "Introduction: Getting Started",
-          "from": "the Introduction",
-          "lessonId": "intro",
-          "blockId": "journal"
-        },
-        {
-          "title": "Week 1 Check-in",
-          "from": "Week 1",
-          "lessonId": "week-1",
-          "blockId": "journal"
-        },
-        {
-          "title": "Week 2 Check-in",
-          "from": "Week 2",
-          "lessonId": "week-2",
-          "blockId": "journal"
-        }
-      ]
+     "id": "commit",
+     "rows": 2,
+     "label": "Your next real use: what you'll do, with whom, and by when",
+     "placeholder": "One specific action with a date"
     }
-  ]
+   ],
+   "criteria": [
+    "Answers are specific to the learner's real week (names, meetings, examples), not generic statements",
+    "Field-assignment answers say who they met and capture at least one concrete piece of feedback or takeaway",
+    "The coach check-in identifies at least one concrete topic, challenge or question to talk through",
+    "The value propositions are written in the partner's language, not as a service list",
+    "The core takeaway is in the learner's own words rather than the lesson's"
+   ],
+   "coachContext": "Course: OneAccord's 'Building a Consulting Practice in OneAccord', a 12-week onboarding for newly joined Principals that follows Discovery Day. Weekly rhythm: a short lesson with video, field assignments in the real world, a check-in the learner writes into their Coaching Journal, and a 30-minute call with their coach, an assigned Managing Principal. Field assignments across the course: Team Integration (weeks 1-5, meet a new Principal each week); Developing Your Referral Network (weeks 1-4 and 9-12, four referral-partner conversations per round, each observed by someone who completes the OA Principal Evaluation Form); Prospect Discovery (weeks 5-8, practice discovery conversations with a CEO connection, investigating needs rather than selling). Target: at least eight referral-partner appointments over the course. OneAccord's brand promise is 'We make companies more valuable'; values are Service, Compassion and Truth. The firm's edge is a team of proven operators who bring the right expertise at the right time, not one consultant who is good at everything. Owner dependency is usually the largest risk discounting a private company's value, often 10-30 percent, and earn-outs shift part of the price to milestones the seller no longer controls. Never quote prices or fees: price, scope and any referral-fee question go to the Managing Principal. The learner's journal answers are read by their human coach; your feedback is coaching, not certification."
+  },
+  {
+   "type": "gameplan",
+   "title": "My Coaching Journal",
+   "docSubtitle": "Building a Consulting Practice in OneAccord",
+   "fileName": "My-Coaching-Journal.doc",
+   "introHtml": "<p>Here's your Coaching Journal so far. <strong>Download it and send it to your coach before your weekly call</strong> (or have it open during the call). Each week adds a new entry.</p>",
+   "sections": [
+    {
+     "title": "Introduction: Getting Started",
+     "from": "the Introduction",
+     "lessonId": "intro",
+     "blockId": "journal"
+    },
+    {
+     "title": "Week 1 Check-in",
+     "from": "Week 1",
+     "lessonId": "week-1",
+     "blockId": "journal"
+    },
+    {
+     "title": "Week 2 Check-in",
+     "from": "Week 2",
+     "lessonId": "week-2",
+     "blockId": "journal"
+    }
+   ]
+  }
+ ]
 }
