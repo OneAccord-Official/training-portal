@@ -75,12 +75,12 @@
    "format": "mcq",
    "prompt": "How do OASYS and ninety.io relate?",
    "options": [
+    "OASYS is OneAccord's Business Operating System; ninety.io is the software platform it runs on",
     "They're competing systems; clients pick one",
     "ninety.io is OneAccord's consulting brand; OASYS is the software",
-    "OASYS is OneAccord's Business Operating System; ninety.io is the software platform it runs on",
     "ninety.io is only used for scheduling meetings"
    ],
-   "correctIndex": 2,
+   "correctIndex": 0,
    "feedbackCorrect": "Exactly. OASYS is the system; ninety.io is where the client runs it.",
    "feedbackIncorrect": "OASYS is the system — the principles and practices. ninety.io is the platform that keeps it consistent."
   },
