@@ -108,11 +108,11 @@
    "prompt": "A team member rates the weekly meeting a 7. What should happen?",
    "options": [
     "Nothing; ratings are private",
-    "They briefly explain why and suggest how it could be better",
     "The meeting is repeated",
-    "The facilitator is replaced"
+    "The facilitator is replaced",
+    "They briefly explain why and suggest how it could be better"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Exactly. Anyone under 9 explains, so the meeting keeps improving.",
    "feedbackIncorrect": "Anyone rating below 9 briefly explains why and suggests an improvement."
   },
@@ -121,12 +121,12 @@
    "format": "mcq",
    "prompt": "What are the three ways to resolve an issue in the Weekly Team Meeting?",
    "options": [
-    "Ignore it, delay it, or delegate it",
     "Make it a To-Do, move it to Long-Term Issues, or solve it now",
+    "Ignore it, delay it, or delegate it",
     "Vote, escalate, or archive",
     "Email, call, or schedule a meeting"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Correct.",
    "feedbackIncorrect": "Make it a To-Do, move it to the Long-Term Issues list for the quarterly or annual, or solve it on the spot."
   },
@@ -136,11 +136,11 @@
    "prompt": "In the quarterly team health check, what do low scores usually trace back to?",
    "options": [
     "Pay",
-    "Trust",
     "The software",
+    "Trust",
     "Office space"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Right. Trust is the foundation of Lencioni’s model.",
    "feedbackIncorrect": "Low team health scores usually trace back to trust."
   },

@@ -91,12 +91,12 @@
    "format": "mcq",
    "prompt": "At what level of the company does OASYS operate?",
    "options": [
+    "The leadership level, above the individual functions",
     "Inside a single department, like sales",
     "The front line",
-    "The leadership level, above the individual functions",
     "Only the board of directors"
    ],
-   "correctIndex": 2,
+   "correctIndex": 0,
    "feedbackCorrect": "Exactly. It’s how the company leads and manages, not any one function.",
    "feedbackIncorrect": "OASYS works at the leadership level, above functions like sales, operations and finance."
   },
@@ -106,11 +106,11 @@
    "prompt": "A prospect says: “Isn’t this just EOS with a different logo?” What’s the best answer?",
    "options": [
     "“EOS is outdated; nobody serious uses it now.”",
-    "“They share the same roots. OASYS is as thorough, built on nine core competencies rather than six, and flexible enough to fit your business.”",
     "“It’s a licensed EOS franchise.”",
-    "“It’s software — the system is automatic once you log in.”"
+    "“It’s software — the system is automatic once you log in.”",
+    "“They share the same roots. OASYS is as thorough, built on nine core competencies rather than six, and flexible enough to fit your business.”"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Right. Same roots, real differences, and no trashing of a system his peer group probably respects.",
    "feedbackIncorrect": "All these systems share the same roots. OASYS adopts Ninety’s vocabulary under the OneAccord brand, covers nine core competencies rather than six, and adapts to the client. Never knock the competitor."
   },
@@ -120,11 +120,11 @@
    "prompt": "A leadership team asks why they need to spend a full day on their org chart. What should your answer connect to?",
    "options": [
     "The software’s requirements",
-    "The coach’s preferred method",
     "One of the owner’s objectives, such as building a self-managing company",
+    "The coach’s preferred method",
     "Industry best practice in their vertical"
    ],
-   "correctIndex": 2,
+   "correctIndex": 1,
    "feedbackCorrect": "Exactly. Tie every exercise back to what the owner actually wants.",
    "feedbackIncorrect": "Tie it to the owner’s objectives. A clear org chart is how you build a self-managing company and reduce owner dependence."
   },

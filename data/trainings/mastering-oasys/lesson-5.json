@@ -64,12 +64,12 @@
    "format": "mcq",
    "prompt": "What is the core principle of the BOS coach role?",
    "options": [
-    "Run the client’s operations until they’re ready",
     "Coach the system and hold the team accountable, without running day-to-day operations",
+    "Run the client’s operations until they’re ready",
     "Write the strategic plan for the client",
     "Provide software support"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. You coach; they do the work.",
    "feedbackIncorrect": "You coach the system and hold the team accountable. You don’t run their day-to-day operations."
   },
@@ -93,11 +93,11 @@
    "prompt": "A client has a clear, well-documented vision but struggles badly with accountability. What can you do?",
    "options": [
     "Insist on the standard order anyway",
-    "Adjust the order: validate the vision quickly and focus earlier on structure and goals",
     "Skip vision permanently",
+    "Adjust the order: validate the vision quickly and focus earlier on structure and goals",
     "Decline the engagement"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Right. Flex the order, but cover every element eventually.",
    "feedbackIncorrect": "You can adjust the order of the foundational work to fit the client, as long as every element is eventually covered."
   },
@@ -108,10 +108,10 @@
    "options": [
     "EOS doesn’t work",
     "OASYS is less structured",
-    "Equally thorough, built on 9 core competencies, and more flexible to meet the client where they are",
-    "They’re identical"
+    "They’re identical",
+    "Equally thorough, built on 9 core competencies, and more flexible to meet the client where they are"
    ],
-   "correctIndex": 2,
+   "correctIndex": 3,
    "feedbackCorrect": "Exactly. Thorough, broader, and flexible, without knocking EOS.",
    "feedbackIncorrect": "OASYS is as thorough as EOS, covers 9 core competencies, and is more flexible. Don’t knock the competitor."
   },

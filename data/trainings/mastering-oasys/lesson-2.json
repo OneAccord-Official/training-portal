@@ -126,11 +126,11 @@
    "prompt": "Put the opening of an engagement in the right order.",
    "options": [
     "Two-day session → kickoff → baseline → weekly meetings",
-    "Kickoff, including a named BOS Champion and locked dates → baseline assessments → two-day session → weekly meetings",
     "Baseline → weekly meetings → two-day session → kickoff",
-    "Proposal → two-day session → baseline → kickoff"
+    "Proposal → two-day session → baseline → kickoff",
+    "Kickoff, including a named BOS Champion and locked dates → baseline assessments → two-day session → weekly meetings"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Right. Kickoff first — it secures the champion and the dates while enthusiasm is high — then the baseline, then the two days, then the weekly rhythm.",
    "feedbackIncorrect": "Kickoff comes first: it’s where the client’s BOS Champion is named and every date gets booked. The baseline follows, so the two-day session starts from evidence rather than opinion."
   },
@@ -154,11 +154,11 @@
    "prompt": "Why does Doug recommend “teach one, coach one” for weekly meetings?",
    "options": [
     "Weekly meetings aren’t important",
-    "Running more than about two makes the team dependent on you",
     "Clients won’t pay for more",
+    "Running more than about two makes the team dependent on you",
     "ninety.io runs them automatically"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Right. Model it, then coach it, so they own it.",
    "feedbackIncorrect": "If you run more than about two, the team starts depending on you. Teach one, then coach one."
   },
@@ -167,12 +167,12 @@
    "format": "mcq",
    "prompt": "When is a graduation “premature”?",
    "options": [
-    "Any time before 24 months",
     "When the client isn’t yet about 80% strong across the 9 core competencies",
+    "Any time before 24 months",
     "When the client has used ninety.io for a year",
     "Only when the coach decides to leave"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Correct. Strength across the competencies, not the calendar, is the test.",
    "feedbackIncorrect": "Premature graduation means the client isn’t yet about 80% strong across the 9 core competencies."
   },
