@@ -63,11 +63,11 @@
    "prompt": "How is year one of an engagement structured?",
    "options": [
     "Three workshops, two to four weeks apart, then quarterly reviews",
-    "A two-day session — day 1 Foundation Setting, day 2 Vision and Goal Setting — plus three quarterly sessions",
     "Weekly coaching for a year with no sessions",
+    "A two-day session — day 1 Foundation Setting, day 2 Vision and Goal Setting — plus three quarterly sessions",
     "A one-day retreat and monthly meetings"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Right — and every year after is the same two-day plus three pattern, ongoing.",
    "feedbackIncorrect": "Year one is one two-day session (day 1 Foundation Setting, day 2 Vision and Goal Setting) plus three quarterlies. Revisit Lesson 3."
   },
@@ -77,11 +77,11 @@
    "prompt": "During Data, a KPI is badly off target. What happens next?",
    "options": [
     "The team analyses it during Data",
-    "It goes to the Issues list, and is discussed in the Issues section",
     "It’s escalated to the board",
-    "It waits for the quarterly"
+    "It waits for the quarterly",
+    "It goes to the Issues list, and is discussed in the Issues section"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Correct. Identify, drop to Issues, keep moving — otherwise the hour disappears.",
    "feedbackIncorrect": "Off-track numbers go to the Issues list. Revisit Lesson 4."
   },
@@ -91,11 +91,11 @@
    "prompt": "When is a client ready to graduate?",
    "options": [
     "After 12 months",
-    "When they ask to",
     "When they are about 80% strong across the 9 core competencies",
+    "When they ask to",
     "When they stop using ninety.io"
    ],
-   "correctIndex": 2,
+   "correctIndex": 1,
    "feedbackCorrect": "Right. Strength across the competencies, not the calendar.",
    "feedbackIncorrect": "About 80% strength across the nine core competencies. Revisit Lesson 2."
   },
@@ -105,11 +105,11 @@
    "prompt": "The client asks who pays for their Ninety licence. What’s the accurate answer?",
    "options": [
     "The client pays OneAccord monthly for it",
-    "OneAccord pays for it for as long as we are the client’s active coach",
     "The coach pays and reclaims it",
-    "Nobody pays; it’s included in the trial"
+    "Nobody pays; it’s included in the trial",
+    "OneAccord pays for it for as long as we are the client’s active coach"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Right. Access and cost are covered — and if something is missing, ask Jesse.",
    "feedbackIncorrect": "OneAccord pays for the Ninety licence while we are the client’s active coach, so there is nothing for you to arrange or bill. Revisit Lesson 5."
   },
@@ -118,12 +118,12 @@
    "format": "mcq",
    "prompt": "A client asks you to run their weekly meetings for the next quarter. What do you do?",
    "options": [
+    "Run one, then observe and coach the next — teach one, coach one — and hand it over",
     "Agree; it’s what they’re paying for",
     "Decline and explain that they must run everything from next week",
-    "Run one, then observe and coach the next — teach one, coach one — and hand it over",
     "Hand it to the COO without discussion"
    ],
-   "correctIndex": 2,
+   "correctIndex": 0,
    "feedbackCorrect": "Exactly. Model it once, coach it once, then it’s theirs.",
    "feedbackIncorrect": "Teach one, coach one: run one to model it, then observe and coach. More than about two and they depend on you. Revisit Lessons 2 and 5."
   },

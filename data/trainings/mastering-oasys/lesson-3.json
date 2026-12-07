@@ -116,12 +116,12 @@
    "format": "mcq",
    "prompt": "Who should be in the room for the two days?",
    "options": [
-    "Every employee",
     "Senior leaders only: the CEO and the leaders who manage functions",
+    "Every employee",
     "Only the CEO",
     "The CEO plus their executive assistant"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. It’s leadership-level work, and about five people is ideal.",
    "feedbackIncorrect": "Senior leaders only: the owner or CEO and the people who report to them and manage functions."
   },
@@ -131,11 +131,11 @@
    "prompt": "How is year one structured now?",
    "options": [
     "Three separate workshops, two to four weeks apart",
-    "One two-day session — day one Foundation Setting, day two Vision and Goal Setting — plus three quarterly sessions",
     "A one-day session, then weekly coaching for a year",
-    "Four quarterly sessions and no annual"
+    "Four quarterly sessions and no annual",
+    "One two-day session — day one Foundation Setting, day two Vision and Goal Setting — plus three quarterly sessions"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Exactly. The old three-workshops-over-several-weeks model is retired. Coaches may adapt how they run the two days; the work they carry is fixed.",
    "feedbackIncorrect": "The engagement opens with one two-day session: day one Foundation Setting, day two Vision and Goal Setting. Three quarterlies follow, and every year after has the same two-day plus three pattern."
   },
@@ -158,12 +158,12 @@
    "format": "mcq",
    "prompt": "Which is a good company Rock?",
    "options": [
-    "“Improve marketing”",
     "“Launch the new client onboarding process by June 30, owned by Maria, with 90% of new clients going through it”",
+    "“Improve marketing”",
     "“Keep doing what we’re doing”",
     "A list of 15 priorities for the quarter"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. Specific, measurable, time-bound, one owner.",
    "feedbackIncorrect": "Rocks must be SMART with a single owner. “Improve marketing” isn’t specific or measurable."
   },
@@ -173,11 +173,11 @@
    "prompt": "Which describes a Compelling and Audacious Goal (CAG)?",
    "options": [
     "A quarterly revenue target",
-    "A bold, measurable goal at least five years out that’s consistent with the Focus Filters",
     "The company’s mission statement",
+    "A bold, measurable goal at least five years out that’s consistent with the Focus Filters",
     "A list of core values"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Exactly.",
    "feedbackIncorrect": "A CAG is bold, measurable, consistent with the Focus Filters, and set at least five years out."
   },
