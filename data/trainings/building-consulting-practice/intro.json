@@ -95,12 +95,12 @@
    "format": "mcq",
    "prompt": "Three weeks in, you've completed every lesson but held no field conversations. What is the most useful thing to do?",
    "options": [
-    "Finish the remaining lessons first, then start the conversations with a full picture",
     "Book two field conversations this week and use the lessons to prepare for them",
+    "Finish the remaining lessons first, then start the conversations with a full picture",
     "Tell your coach the material is good but the timing isn't right yet",
     "Wait until you have a clearer idea of which partners to approach"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. The lessons exist to prepare you for conversations that are already booked. Booking first is what keeps the two moving together.",
    "feedbackIncorrect": "The course is built the other way round: book the conversations, then let each lesson get you ready for the one coming up. Lessons without meetings turn into reading, and reading doesn't build a practice."
   },

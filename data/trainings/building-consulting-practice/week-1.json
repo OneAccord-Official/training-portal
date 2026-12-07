@@ -71,11 +71,11 @@
    "prompt": "A company has $1M in sustainable EBITDA and a 5x multiple, but it depends heavily on its owner. Using the video's example, what might a buyer value it at after the owner-dependency discount?",
    "options": [
     "$5 million",
-    "$4 million",
     "$6 million",
-    "$1 million"
+    "$1 million",
+    "$4 million"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Right. A 20% discount takes $5M to $4M, before any other risks.",
    "feedbackIncorrect": "The potential value is $5M; a 20% owner-dependency discount brings it to about $4M."
   },
@@ -85,11 +85,11 @@
    "prompt": "Why is an earn-out risky for a selling owner?",
    "options": [
     "It's taxed at a higher rate",
-    "It's paid only if milestones are met after the sale, when the owner no longer controls the business",
     "It must be paid back if the business grows",
+    "It's paid only if milestones are met after the sale, when the owner no longer controls the business",
     "Buyers can cancel it at any time"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Exactly. The owner gives up control but still carries the risk.",
    "feedbackIncorrect": "Earn-outs depend on post-sale milestones, and the seller has no control once the company is sold."
   },
@@ -98,12 +98,12 @@
    "format": "mcq",
    "prompt": "A partner describes a client: four million in revenue, growing steadily, the owner is still the top salesperson and signs off on everything, and he wants to sell in about four years. What do you say?",
    "options": [
-    "Nothing yet — four million is small for the kind of work we do",
     "The dependency is what a buyer will discount, so the work starts now, not at the sale",
+    "Nothing yet — four million is small for the kind of work we do",
     "Wait until two years out, when he's serious about selling",
     "Recommend he talks to an M&A advisor first and come back after the sale"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. The gap between what the business is worth and what he'll receive is being created every month he stays in every decision. Four years is the runway, not the reason to wait.",
    "feedbackIncorrect": "Size isn't the test — dependency is. Every month the owner stays at the centre of the business is a month of value the buyer will discount, and the last two years are too late to change what a buyer sees in diligence."
   },

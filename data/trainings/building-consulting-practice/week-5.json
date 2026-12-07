@@ -93,12 +93,12 @@
    "format": "mcq",
    "prompt": "Of the two enquiries in the opening: the owner who wants you to run operations, and the owner whose team can't agree on priorities — which fits the way OneAccord works, and why?",
    "options": [
-    "The first: it's simpler work with a clear scope and a single decision-maker",
     "The second: the owner keeps the authority and the team learns to decide, so the change lasts",
+    "The first: it's simpler work with a clear scope and a single decision-maker",
     "Both equally — revenue is revenue",
     "Neither: OneAccord only works with companies above a certain size"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. Our work sits with the leadership team: the owner keeps authority, the team learns to decide, and the capability stays when we leave.",
    "feedbackIncorrect": "Taking over operations makes the owner more dependent, not less — the opposite of what we sell. The team that learns to decide is the engagement that lasts."
   },
@@ -108,11 +108,11 @@
    "prompt": "Which owner is most likely to have a value problem, even though the business is performing well?",
    "options": [
     "A owner who has hired a strong COO and steps in only on strategy",
-    "An owner everyone loves who personally holds the top five customer relationships",
     "An owner who has just completed a succession plan with her two children",
+    "An owner everyone loves who personally holds the top five customer relationships",
     "An owner who delegates sales to a team with a documented process"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Right. The relationships are the glue. Remove the owner and the biggest customers go with them, which is exactly what a buyer prices in.",
    "feedbackIncorrect": "The harder the owner is to replace, the larger the discount. Strong relationships held personally are the most common form of that, and the most invisible to the owner."
   },

@@ -71,10 +71,10 @@
    "options": [
     "Learn it quickly so you can deliver it yourself",
     "Decline that part of the work",
-    "Bring in a fellow Principal whose strengths fit",
-    "Refer the client to a competitor"
+    "Refer the client to a competitor",
+    "Bring in a fellow Principal whose strengths fit"
    ],
-   "correctIndex": 2,
+   "correctIndex": 3,
    "feedbackCorrect": "Right. Focus on your strengths and lean on the team.",
    "feedbackIncorrect": "Lean on the team: bring in a Principal whose strengths fit, so the client gets the best possible service."
   },
@@ -84,11 +84,11 @@
    "prompt": "You have about four hours a month for relationship building outside client work. Which use is most likely to build a practice?",
    "options": [
     "Attend as many networking events as possible and collect contacts",
-    "Go deep with three or four partners who already trust you, and help them serve their clients",
     "Spend the time with prospects who are ready to buy now",
+    "Go deep with three or four partners who already trust you, and help them serve their clients",
     "Reconnect with everyone in your contact list once a quarter"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Right. Depth with a few trusted partners produces introductions; breadth produces business cards.",
    "feedbackIncorrect": "Relationships compound through depth, not volume. Three or four partners who know what you do and trust you will introduce you repeatedly; a stack of contacts will not."
   },

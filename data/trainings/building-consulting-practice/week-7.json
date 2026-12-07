@@ -66,11 +66,11 @@
    "prompt": "A private-equity group is about to acquire a regional distributor and worries the business depends on its founder. How could OneAccord help the buyer?",
    "options": [
     "Only by finding them a different company",
-    "By evaluating the dependency and leadership gaps, then helping develop leaders and systems after the deal",
     "By negotiating a lower price on their behalf",
+    "By evaluating the dependency and leadership gaps, then helping develop leaders and systems after the deal",
     "OneAccord only works with sellers"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Right. We help buyers evaluate and then strengthen what they've bought.",
    "feedbackIncorrect": "OneAccord helps buyers too: evaluating the business and then improving it, for example by developing leaders so it no longer depends on the founder."
   },
@@ -80,11 +80,11 @@
    "prompt": "Which is the clearest sign a seller needs help before going to market?",
    "options": [
     "Revenue grew last year",
-    "The owner holds the key customer relationships and makes most decisions",
     "They have an accountant",
-    "They have a website"
+    "They have a website",
+    "The owner holds the key customer relationships and makes most decisions"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Exactly. That's owner dependency, and it will cost them at sale.",
    "feedbackIncorrect": "When the owner holds key relationships and decisions, buyers discount the value."
   },

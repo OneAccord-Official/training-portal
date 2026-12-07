@@ -70,11 +70,11 @@
    "prompt": "What role did OneAccord play at the backup-power company?",
    "options": [
     "Investment banker for the asset purchase",
-    "Fractional chief operations officer",
     "Outsourced sales team",
-    "Board member only"
+    "Board member only",
+    "Fractional chief operations officer"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Right. Fractional COO: building the team, culture and plan.",
    "feedbackIncorrect": "He engaged OneAccord as a fractional COO."
   },
@@ -83,12 +83,12 @@
    "format": "mcq",
    "prompt": "Which situation is the clearest case for bringing a colleague into an engagement?",
    "options": [
-    "The client's work is bigger than your available hours this quarter",
     "The client needs expertise you don't have, and the gap is in the part that matters most",
+    "The client's work is bigger than your available hours this quarter",
     "You'd like to learn a new area of the business",
     "The client has asked to meet more of the OneAccord team"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. A capability gap in the critical part of the work is where a colleague changes the outcome, not just the workload.",
    "feedbackIncorrect": "Capacity is a scheduling problem; a capability gap in the most important part of the work is the case where collaboration changes the result. Learning on a client's time is the one answer that never belongs here."
   },

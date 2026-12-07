@@ -56,12 +56,12 @@
    "format": "mcq",
    "prompt": "What happened to the 'C-players' on the retailer's leadership team?",
    "options": [
+    "Within months they left, unwilling or unable to live up to the working contract, and were replaced by A-players",
     "They were all fired on day one",
     "They were given new titles",
-    "Within months they left, unwilling or unable to live up to the working contract, and were replaced by A-players",
     "Nothing; the team stayed the same"
    ],
-   "correctIndex": 2,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. The working contract made expectations clear, and that sorted out who was committed.",
    "feedbackIncorrect": "Three left within months because they wouldn't or couldn't make the changes they'd committed to, and A-players replaced them."
   },

@@ -71,11 +71,11 @@
    "prompt": "You have one afternoon a month to invest in visibility. Which is most likely to produce qualified introductions over a year?",
    "options": [
     "Attending as many events as you can and following up by email",
-    "Speaking on one panel at an association your ideal clients belong to, then following up with everyone who asked a question",
     "Sponsoring a table at a charity gala",
-    "Joining three networking groups and rotating between them"
+    "Joining three networking groups and rotating between them",
+    "Speaking on one panel at an association your ideal clients belong to, then following up with everyone who asked a question"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Right. A panel puts you in front of the right room as a peer with something useful to say, and the questions are the introductions.",
    "feedbackIncorrect": "Attendance produces contacts; visibility produces credibility. One panel in front of the right membership, with a useful takeaway, does more than months of working rooms."
   },

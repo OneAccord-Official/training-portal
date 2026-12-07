@@ -57,11 +57,11 @@
    "prompt": "A wealth advisor's clients are mostly owners in their 60s thinking about retirement. Which message is most likely to resonate with the advisor?",
    "options": [
     "We can help their clients' businesses grow faster next year",
-    "We can help increase what the business is worth, and what the owner actually receives, before a sale",
     "We can lower their clients' tax bill this year",
-    "We offer a discount for referrals"
+    "We offer a discount for referrals",
+    "We can help increase what the business is worth, and what the owner actually receives, before a sale"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Right. For owners nearing an exit, value and owner dependency are the issue, and that matters to their advisor too.",
    "feedbackIncorrect": "For exiting owners, the message is value: reducing owner dependency and preparing the business before a sale."
   },
@@ -71,11 +71,11 @@
    "prompt": "An owner you've just met describes her company: forty staff, a leadership team that meets weekly, sales growing faster than she can hire, and her own week spent approving everything. Which season is she in, and what does she need most?",
    "options": [
     "Starting out — she needs cash discipline and a repeatable offer",
-    "Scaling up — she needs to get out of the approval queue and build the layer beneath her",
     "Planning an exit — she needs a valuation and a broker",
+    "Scaling up — she needs to get out of the approval queue and build the layer beneath her",
     "None of these; forty staff is too small for this conversation"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Right. A leadership team exists but the owner is still the bottleneck. That's the scaling season, and the work is the layer beneath her.",
    "feedbackIncorrect": "Look at where the constraint sits: the team exists, growth is real, and she is still the approval queue. That's scaling up. Selling comes later, and cash-and-first-hires was years ago."
   },

@@ -62,12 +62,12 @@
    "format": "mcq",
    "prompt": "Back to the owner who wants the controller's departure left out of the bank summary. Which response holds both the value and the relationship?",
    "options": [
+    "Say plainly that you can't leave it out, explain what a lender does when it finds the gap later, and offer to help him present it with the fix already underway",
     "Leave it out — it's his company and his loan application",
     "Refuse to help and end the engagement, since it's dishonest",
-    "Say plainly that you can't leave it out, explain what a lender does when it finds the gap later, and offer to help him present it with the fix already underway",
     "Include it but keep it vague, so the bank doesn't weigh it heavily"
    ],
-   "correctIndex": 2,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. Truth is stated, not negotiated, and the useful move is to make honesty the path to the loan rather than an obstacle to it.",
    "feedbackIncorrect": "Leaving it out is a misrepresentation, and refusing outright ends a relationship you could have saved. Say what you won't do, show him why the lender will find it anyway, and offer the version that's both true and fundable."
   },

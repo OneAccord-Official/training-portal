@@ -75,11 +75,11 @@
    "prompt": "You're meeting an owner who is sceptical of consultants and has agreed to thirty minutes only because his CPA asked him to. What's the strongest thing to bring?",
    "options": [
     "Your own credentials and the industries you've worked in",
-    "A short client testimonial from a business like his, plus your coach if she's available",
     "A full proposal so he can see what he'd be buying",
-    "A list of every service OneAccord offers, so he can pick"
+    "A list of every service OneAccord offers, so he can pick",
+    "A short client testimonial from a business like his, plus your coach if she's available"
    ],
-   "correctIndex": 1,
+   "correctIndex": 3,
    "feedbackCorrect": "Right. Someone else's experience is more credible than your description of yourself, and a senior colleague in the room raises the stakes in your favour.",
    "feedbackIncorrect": "With thirty sceptical minutes, let a client speak and let a senior colleague carry weight. Credentials are for later, and a proposal before discovery answers questions he hasn't asked."
   },
@@ -88,12 +88,12 @@
    "format": "mcq",
    "prompt": "A company in an industry you've never worked in has doubled revenue in two years and is now missing deadlines, losing managers, and improvising every week. Where do you start?",
    "options": [
-    "Learn the industry properly before offering any help",
     "Start with the operating layer every growing company needs: priorities, ownership, and a meeting rhythm that survives the growth",
+    "Learn the industry properly before offering any help",
     "Recommend they slow growth until processes catch up",
     "Bring in a specialist from their industry and step back"
    ],
-   "correctIndex": 1,
+   "correctIndex": 0,
    "feedbackCorrect": "Right. The industry is the context, not the problem. Growth outrunning the operating layer looks the same in every trade.",
    "feedbackIncorrect": "You don't need their trade to see the pattern: doubling revenue without a leadership layer, clear priorities and a rhythm produces exactly these symptoms. Start there; learn the industry as you go."
   },
