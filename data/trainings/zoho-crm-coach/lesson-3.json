@@ -72,11 +72,11 @@
    "prompt": "A client books a 30-minute call and confirms by email — but no Teams link arrives. Where do you look first?",
    "options": [
     "Your Outlook calendar settings",
-    "The Video Conferencing integration in your Bookings profile",
     "The 15-minute buffer setting",
+    "The Video Conferencing integration in your Bookings profile",
     "The client’s confirmation email"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Yes — if Microsoft Teams isn’t authorized under Video Conferencing, the booking is created without a link. Fixing the integration fixes every future booking too.",
    "feedbackIncorrect": "Start with the Video Conferencing integration: if Microsoft Teams isn’t authorized, bookings are created without a link. The buffer and Outlook settings don’t generate meeting links."
   },
