@@ -66,11 +66,11 @@
    "prompt": "Where do you find a visual summary of your pipeline?",
    "options": [
     "The Tasks module",
+    "The Analytics or Dashboards module",
     "The Social tab",
-    "Your email inbox",
-    "The Analytics or Dashboards module"
+    "Your email inbox"
    ],
-   "correctIndex": 3,
+   "correctIndex": 1,
    "feedbackCorrect": "Correct — Analytics holds the dashboards, including Org Overview.",
    "feedbackIncorrect": "It’s the Analytics (dashboards) module — that’s where Org Overview and the pipeline charts live."
   },

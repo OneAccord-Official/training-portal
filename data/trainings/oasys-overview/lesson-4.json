@@ -116,11 +116,11 @@
    "prompt": "What does year one's two-day session carry?",
    "options": [
     "Sales training and a budget review",
-    "A SWOT analysis and a hiring plan",
     "Day one Foundation Setting, day two Vision and Goal Setting",
+    "A SWOT analysis and a hiring plan",
     "A software setup day and a demo"
    ],
-   "correctIndex": 2,
+   "correctIndex": 1,
    "feedbackCorrect": "Correct — and coaches may adapt how they run the two days, but that's the work they carry.",
    "feedbackIncorrect": "Day one is Foundation Setting, day two is Vision and Goal Setting. That's the Foundation work, and it's why year one's annual session is the two-day onboarding."
   },
@@ -129,12 +129,12 @@
    "format": "mcq",
    "prompt": "Which option does OneAccord always recommend?",
    "options": [
-    "The full coached OASYS engagement with an implementer coach",
     "Do it yourself after reading Traction",
     "Group coaching with other companies",
+    "The full coached OASYS engagement with an implementer coach",
     "Buying ninety.io with no support"
    ],
-   "correctIndex": 0,
+   "correctIndex": 2,
    "feedbackCorrect": "Right. Lead with the full coached engagement; self-implementation on ninety.io is an honest fallback for clients who can't support a full engagement yet.",
    "feedbackIncorrect": "We always recommend the full coached engagement. Self-implementation is a real option for budget-limited clients, not the recommendation."
   },
@@ -144,11 +144,11 @@
    "prompt": "How does the practice define success in an engagement?",
    "options": [
     "Selling the company",
+    "Steady improvement across ten factors that serve the owner objectives",
     "Finishing the implementation sessions",
-    "Hitting one revenue target",
-    "Steady improvement across ten factors that serve the owner objectives"
+    "Hitting one revenue target"
    ],
-   "correctIndex": 3,
+   "correctIndex": 1,
    "feedbackCorrect": "Exactly. Ten factors, improving quarter by quarter — continuous improvement, not one finish line.",
    "feedbackIncorrect": "Success is steady improvement across ten factors, from strategy and vision to financial performance and enterprise value — all of them serving the three owner objectives."
   },

@@ -72,12 +72,12 @@
    "format": "mcq",
    "prompt": "A prospect calls you. You’ve never spoken with them, and you want to know within seconds whether anyone else at OneAccord has. Where do you look first?",
    "options": [
-    "Global Search in the top bar",
     "The Leads list, filtered to today",
+    "Global Search in the top bar",
     "The Recent Items clock icon",
     "Your Outlook inbox"
    ],
-   "correctIndex": 0,
+   "correctIndex": 1,
    "feedbackCorrect": "Yes — Global Search looks across every module at once, so it catches a Lead, a Contact, a Company or a Buyer’s Journey record in one go.",
    "feedbackIncorrect": "Global Search is the fastest first move, because it searches every module at once. Checking only the Leads list misses anyone who has already been converted to a Contact, Company or Buyer’s Journey record."
   },

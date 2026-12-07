@@ -50,12 +50,12 @@
    "format": "mcq",
    "prompt": "Which of these is something Zia can help you do?",
    "options": [
-    "Suggest the best time to contact a Lead based on their email and call patterns",
     "Move a Buyer’s Journey record to the next Blueprint stage automatically",
+    "Suggest the best time to contact a Lead based on their email and call patterns",
     "Sign a contract on your behalf",
     "Approve a Managing Principal’s review"
    ],
-   "correctIndex": 0,
+   "correctIndex": 1,
    "feedbackCorrect": "Correct — Best Time to Contact analyses patterns and suggests a window. Zia doesn’t move stages or sign anything.",
    "feedbackIncorrect": "Zia can suggest the best time to contact a Lead from their email and call patterns. Stage moves and signatures stay with people."
   },

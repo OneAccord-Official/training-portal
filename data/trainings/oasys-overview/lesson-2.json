@@ -73,12 +73,12 @@
    "format": "mcq",
    "prompt": "A CEO tells you: “Our plan is solid. Marketing has its goals, sales has its own, operations has theirs. Everyone's busy. We just never seem to move as one company.” Which pattern is he describing?",
    "options": [
-    "Misalignment across functions",
     "No clear direction",
+    "Misalignment across functions",
     "Too busy and too close",
     "A comfortable owner with no pain"
    ],
-   "correctIndex": 0,
+   "correctIndex": 1,
    "feedbackCorrect": "Right. Everyone has priorities; the company doesn't have one short list they share. That's misalignment — and the fix is shared priorities and accountability, not another planning session.",
    "feedbackIncorrect": "He has direction and he has activity. What he doesn't have is one short list the whole leadership team is pulling on. That's misalignment."
   },
@@ -103,10 +103,10 @@
    "options": [
     "A longer, better-written vision statement",
     "A yearly SWOT refresh",
-    "A cleaner one-page design",
-    "Three 90-day priorities, each with a named owner and a number that shows progress"
+    "Three 90-day priorities, each with a named owner and a number that shows progress",
+    "A cleaner one-page design"
    ],
-   "correctIndex": 3,
+   "correctIndex": 2,
    "feedbackCorrect": "Exactly. A short list, a name against each, and a number — that's what turns a plan into a Tuesday conversation.",
    "feedbackIncorrect": "It's the 90-day priorities with an owner and a number. Vision and design improve the document; priorities, owners and measures improve the execution."
   },
