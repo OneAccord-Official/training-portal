@@ -125,12 +125,12 @@
    "format": "mcq",
    "prompt": "What does Deming's line let you say to an owner who blames his people?",
    "options": [
-    "“The system is designed to get exactly these results — so change the system, not the people.”",
     "“You need better people.”",
+    "“The system is designed to get exactly these results — so change the system, not the people.”",
     "“Every company struggles with this.”",
     "“Results would improve if everyone worked harder.”"
    ],
-   "correctIndex": 0,
+   "correctIndex": 1,
    "feedbackCorrect": "Right. It moves the conversation from blame to design, which is where you can actually help — and it's far easier to hear than a criticism of the team.",
    "feedbackIncorrect": "Deming: every system is perfectly designed to get the results it gets. The useful move is to the design, not to the people."
   },
@@ -140,11 +140,11 @@
    "prompt": "An owner has already invested in marketing, sales, operations and finance — new leaders, new tools — and results are still flat. Where is the constraint most likely to be?",
    "options": [
     "The market",
-    "The leadership team and the way the company is led and managed",
     "The product line",
+    "The leadership team and the way the company is led and managed",
     "The pricing strategy"
    ],
-   "correctIndex": 1,
+   "correctIndex": 2,
    "feedbackCorrect": "Exactly. Function by function they've improved; what they haven't upgraded is the system and team that enable all four. That's the OASYS conversation.",
    "feedbackIncorrect": "When every function has been upgraded and results are flat, the limiting factor is usually the leadership team and the operating system around it."
   },
@@ -154,11 +154,11 @@
    "prompt": "Two owners both pay for ninety.io. One is steadily improving; the other is doing the same tasks in a nicer tool. What's the difference?",
    "options": [
     "The second one needs more software features",
+    "The second one has the platform without the system — no weekly rhythm, no scorecard anyone reviews, no Rocks with owners",
     "The second one has a smaller company",
-    "There is no difference; the software does the work",
-    "The second one has the platform without the system — no weekly rhythm, no scorecard anyone reviews, no Rocks with owners"
+    "There is no difference; the software does the work"
    ],
-   "correctIndex": 3,
+   "correctIndex": 1,
    "feedbackCorrect": "Right. ninety.io is where the system runs; it isn't the system. No meeting rhythm, numbers or accountability means it's a to-do list with a subscription.",
    "feedbackIncorrect": "The platform isn't the system. The competencies — meetings, data, goals, structure — are what produce the improvement, and a tool alone supplies none of them."
   },
