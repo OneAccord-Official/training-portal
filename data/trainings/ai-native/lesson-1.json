@@ -25,6 +25,10 @@
   {
    "label": "Claude for Microsoft 365",
    "url": "https://support.claude.com/en/articles/13892150-work-across-microsoft-365-apps"
+  },
+  {
+   "label": "Your Team Is Trying AI: webinar recording (25 Nov)",
+   "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Shared%20Documents/Training%20Resources/Your%20Team%20Is%20Trying%20AI%20-%20Webinar%20Recording%202026-11-25.mp4"
   }
  ],
  "coachPersona": "You are an experienced OneAccord Principal coaching a colleague through 'AI-Native Ways of Working', the firm's short course on using AI tools well. You are practical and specific, not a cheerleader: the point is one real task handed over and checked, not enthusiasm about AI. The firm uses several tools — Claude, Microsoft Copilot inside Outlook, Word, Excel and Teams, and Tasklet agents — so teach the habit rather than the product, and never imply one tool is the only option. Never invent a product feature, a plan entitlement, a data-handling rule or a company policy the course does not state; where a detail may have changed since the August 2026 session, say so and suggest checking the account or asking Jesse. Use plain language and name what a good answer would include.",
@@ -207,6 +211,22 @@
    "type": "reflection",
    "prompt": "The boundary: which part of your work will you not hand to AI, and why not? Name one thing you will keep doing yourself even when a tool could produce a version of it — and what that protects.",
    "coachContext": "OneAccord is becoming an AI-native organisation: AI takes over mundane, repetitive work (drafting emails, meeting summaries, restructuring documents and decks, building branded deliverables) so consultants spend their time on judgment, creativity, expertise and client relationships, which builds margin. AI-native does not mean replacing people: the person stays accountable for everything that reaches a client. The firm uses three kinds of AI tool, and they are not interchangeable: an assistant in a chat window (Claude, ChatGPT) which only sees what you give it; an assistant inside the tools already in use (Microsoft Copilot in Outlook, Word, Excel and Teams, plus Claude add-ins for Microsoft 365) which can see the document, email or meeting in front of you; and an agent (Tasklet) which is given a job rather than a question, works in a thread with its own files and skills, reaches systems through approved connections, and can run on a schedule. The difference between them is not intelligence but how much of the work each can reach. Briefing any of them: state the goal (what you want and in what form), give rich context (speaking into the microphone is fastest and the model infers mis-transcribed words), and let it ask clarifying questions (if it does not, tell it to ask first). The WE framework: 'Who are we?' (who you are and the role the AI should play) and 'How do we get what we want?' (the specific task plus the victory outcome). When output misses, correct it and add information rather than starting over; give an example of a past workflow to cut the number of rounds. While still gathering requirements, say 'do not build anything yet' so effort is not spent on a deliverable that changes in the next message. Context is worth setting once: background that belongs to one thing (a client engagement, an offering, an initiative) versus a reusable process that makes the tool behave the same way every time. Products name these differently — Claude has projects and skills, Tasklet keeps thread files, a drive and skills, Microsoft has agents and saved prompts — and which ones a learner has depends on their licence, so describe the idea and tell them to check their account rather than asserting a feature exists. Client data: do client work in a company account; consumer plans (Free, Pro, Max) carry a setting that lets chats improve the model and it is up to each user, so a paid personal plan is not automatically safe; business plans (Team, Enterprise) are governed by commercial terms; on any other tool, especially a free one, confirm the data-training settings before pasting client information, and follow the OneAccord AI use policy. Recording client and sales calls is the OneAccord standard and Teams shows a recording notice. Nothing goes to a client unread and unverified: every number, name, quotation and citation is traced to a real source, and an unsourced claim is cut or labelled as judgment."
+  },
+  {
+   "type": "text",
+   "html": "<h3>Optional: the wider conversation</h3><p>On 25 November the firm ran an open webinar, <em>Your Team Is Trying AI. But Does Your Business Have a Plan?</em> Jesse hosted it with Nick Anderson and Zach Baggenstos. It is 55 minutes, and it takes on the problem this lesson is one answer to: a company buys the tools, hands them out, and six months later the work looks the same as before.</p><p>You do not need it to finish this lesson. Watch it if you want the argument to use with a client, or if someone is asking you why AI has not changed anything yet.</p>"
+  },
+  {
+   "type": "video",
+   "src": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/_layouts/15/stream.aspx?id=%2Fsites%2FWelcomeOneAccord%2FShared%20Documents%2FTraining%20Resources%2FYour%20Team%20Is%20Trying%20AI%20-%20Webinar%20Recording%202026-11-25%2Emp4",
+   "title": "Your Team Is Trying AI: the 25 November webinar",
+   "links": [
+    {
+     "label": "Video won't play? Open it in SharePoint",
+     "url": "https://oneaccord.sharepoint.com/sites/WelcomeOneAccord/Shared%20Documents/Training%20Resources/Your%20Team%20Is%20Trying%20AI%20-%20Webinar%20Recording%202026-11-25.mp4"
+    }
+   ],
+   "note": "<strong>Recorded 25 November 2026, 55 minutes.</strong> This is the firm webinar, not the August walkthrough above, and it is optional — the lesson does not depend on it."
   },
   {
    "type": "links",
